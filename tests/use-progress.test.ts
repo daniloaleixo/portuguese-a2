@@ -31,6 +31,19 @@ describe('useProgress', () => {
     expect(result.current.error).toBeNull()
   })
 
+  it('in StrictMode reads storage once and saves nothing before an update', () => {
+    const saved = { ...emptyProgress(new Date('2026-12-01T10:00:00Z')), studyDays: ['2026-12-01'] }
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(saved))
+    const getItem = vi.spyOn(Storage.prototype, 'getItem')
+    const setItem = vi.spyOn(Storage.prototype, 'setItem')
+    const { result } = renderHook(() => useProgress(), { reactStrictMode: true })
+    expect(result.current.ready).toBe(true)
+    expect(result.current.progress?.studyDays).toEqual(['2026-12-01'])
+    expect(getItem).toHaveBeenCalledTimes(1)
+    expect(setItem).not.toHaveBeenCalled()
+    expect(persist).toHaveBeenCalledTimes(1)
+  })
+
   it('loads saved progress', () => {
     const saved = { ...emptyProgress(new Date('2026-12-01T10:00:00Z')), studyDays: ['2026-12-01'] }
     localStorage.setItem(STORAGE_KEY, JSON.stringify(saved))

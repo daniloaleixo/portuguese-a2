@@ -1,10 +1,9 @@
 'use client'
 
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import type { Player } from '@/lib/audio-player'
-import { cardId, type Deck, type Direction } from '@/lib/deck/types'
-import { nextDayStart, studyDay } from '@/lib/srs/day'
-import { applyRating, EARLY_LEARNING_MS, nextCard, remaining, type QueueCard } from '@/lib/srs/queue'
+import type { Deck } from '@/lib/deck/types'
+import { applyRating, nextAvailableAt, nextCard, remaining, type QueueCard } from '@/lib/srs/queue'
 import { previewLabels, type Grade } from '@/lib/srs/scheduler'
 import type { Progress } from '@/lib/storage/schema'
 import { CardView } from './CardView'
@@ -25,29 +24,8 @@ const GRADES: Array<{ grade: Grade; name: string; cls: string }> = [
 ]
 
 const WAIT_CHECK_MS = 15_000
-const other = (d: Direction): Direction => (d === 'pt-en' ? 'en-pt' : 'pt-en')
-
-/**
- * When nextCard has nothing now: the time the next learning card due today becomes available
- * (nextCard offers learning cards EARLY_LEARNING_MS ahead), or null if none is left today.
- */
-function nextLearningAt(deck: Deck, p: Progress, now: Date): number | null {
-  const today = studyDay(now)
-  const endOfDay = nextDayStart(now).getTime()
-  let best: number | null = null
-  for (const word of deck.words) {
-    for (const dir of ['pt-en', 'en-pt'] as const) {
-      const card = p.cards[cardId(word, dir)]
-      if (!card || (card.state !== 1 && card.state !== 3)) continue
-      const due = new Date(card.due).getTime()
-      if (due >= endOfDay) continue
-      const sib = p.cards[cardId(word, other(dir))]
-      if (sib?.last_review && studyDay(new Date(sib.last_review)) === today) continue
-      if (best === null || due < best) best = due
-    }
-  }
-  return best === null ? null : best - EARLY_LEARNING_MS
-}
+/** Grade taps this soon after "Show answer" are ignored: a double tap must not rate the card. */
+const REVEAL_GUARD_MS = 300
 
 export function Study({ deck, progress, update, player, onExit }: Props) {
   const [now, setNow] = useState(() => new Date())
@@ -55,6 +33,7 @@ export function Study({ deck, progress, update, player, onExit }: Props) {
   const [revealed, setRevealed] = useState(false)
   const [done, setDone] = useState(0)
   const [turn, setTurn] = useState(0) // bumps on every new card, even if the same card repeats
+  const revealedAt = useRef(0)
 
   const play = useCallback((file: string) => {
     player.play(file).catch(() => {}) // a failed clip must never break studying
@@ -92,10 +71,11 @@ export function Study({ deck, progress, update, player, onExit }: Props) {
   }, [autoplay, autoFile, turn, play])
 
   function rate(grade: Grade) {
-    if (!current) return
+    if (!current || Date.now() - revealedAt.current < REVEAL_GUARD_MS) return
     const t = new Date()
-    const next = applyRating(progress, current.id, grade, t)
-    update(() => next)
+    const id = current.id
+    let next: Progress = progress
+    update((p) => (next = applyRating(p, id, grade, t)))
     setNow(t)
     setDone((n) => n + 1)
     setRevealed(false)
@@ -104,6 +84,7 @@ export function Study({ deck, progress, update, player, onExit }: Props) {
   }
 
   function reveal() {
+    revealedAt.current = Date.now()
     setNow(new Date())
     setRevealed(true)
   }
@@ -160,11 +141,11 @@ function Grades({ labels, onRate }: { labels: Record<Grade, string>; onRate(g: G
 
 function Finished(props: { deck: Deck; progress: Progress; now: Date; done: number; onExit(): void }) {
   const { deck, progress, now, done, onExit } = props
-  const at = nextLearningAt(deck, progress, now)
+  const at = nextAvailableAt(deck, progress, now)
   const reviewed = done === 1 ? '1 card' : `${done} cards`
 
   if (at !== null) {
-    const minutes = Math.max(1, Math.ceil((at - now.getTime()) / 60_000))
+    const minutes = Math.max(1, Math.ceil((at.getTime() - now.getTime()) / 60_000))
     return (
       <div className="face">
         <h2>Next card in {minutes} min</h2>

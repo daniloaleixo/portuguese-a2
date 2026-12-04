@@ -1,10 +1,10 @@
 'use client'
 
 import type { Deck } from '@/lib/deck/types'
+import { saveBackup } from '@/lib/download-backup'
 import { useInstallPrompt } from '@/lib/install-prompt'
 import { homeStats } from '@/lib/srs/stats'
 import type { Progress } from '@/lib/storage/schema'
-import { downloadBackup } from './Settings'
 import { useNow } from './useNow'
 
 type Props = {
@@ -19,7 +19,7 @@ type Props = {
 const fmt = (n: number) => n.toLocaleString('en-US')
 
 export function Home({ deck, progress, update, rescued, onStudy, onSettings }: Props) {
-  const [now] = useNow(60_000)
+  const now = useNow(60_000)
   const { canInstall, install } = useInstallPrompt()
   const s = homeStats(deck, progress, now)
   const nothingToDo = s.due + s.newLeft === 0
@@ -41,7 +41,7 @@ export function Home({ deck, progress, update, rescued, onStudy, onSettings }: P
       {s.backupReminder && (
         <div className="banner banner-info">
           <span>It&apos;s been a while since your last backup.</span>
-          <button type="button" className="btn btn-small" onClick={() => downloadBackup(progress, update)}>
+          <button type="button" className="btn btn-small" onClick={() => void saveBackup(progress, update)}>
             Back up now
           </button>
         </div>

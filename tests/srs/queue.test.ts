@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import type { Deck, Word } from '@/lib/deck/types'
 import { cardId } from '@/lib/deck/types'
 import { emptyProgress, type Progress } from '@/lib/storage/schema'
-import { applyRating, dueToday, nextCard, remaining } from '@/lib/srs/queue'
+import { applyRating, dueToday, nextAvailableAt, nextCard, remaining } from '@/lib/srs/queue'
 
 const w = (pt: string): Word => ({
   pt, en: pt + '-en', pos: 'noun', gender: '', sentencePt: '', sentenceEn: '', topic: 't', wordAudio: '', sentenceAudio: '',
@@ -191,5 +191,54 @@ describe('01:30 belongs to the previous study day', () => {
     expect(idOf(nextCard(deck, p, at('2026-12-05T03:00:00')))).toBe('b|pt-en')
     // 05:00 is study day 12-05: no longer blocked, due review served
     expect(idOf(nextCard(deck, p, at('2026-12-05T05:00:00')))).toBe('a|en-pt')
+  })
+})
+
+describe('nextAvailableAt', () => {
+  const learningCard = (due: string, lastReview: string, introducedOn: string) => ({
+    due: at(due).toISOString(), stability: 1, difficulty: 5, scheduled_days: 0, learning_steps: 0, reps: 1, lapses: 0,
+    state: 1 as const, last_review: at(lastReview).toISOString(), introducedOn,
+  })
+
+  it('is now when nextCard has a card', () => {
+    expect(nextAvailableAt(deck, fresh(), D1)).toEqual(D1)
+  })
+
+  it('is when the earliest learning card enters the early window, matching nextCard', () => {
+    const p = fresh(0)
+    p.cards['a|pt-en'] = learningCard('2026-12-04T11:00:00', '2026-12-04T09:50:00', '2026-12-04')
+    p.cards['b|pt-en'] = learningCard('2026-12-04T12:00:00', '2026-12-04T09:50:00', '2026-12-04')
+    expect(nextCard(deck, p, D1)).toBeNull()
+    const t = nextAvailableAt(deck, p, D1)!
+    expect(t).toEqual(at('2026-12-04T10:40:00'))
+    expect(nextCard(deck, p, new Date(t.getTime() - 1000))).toBeNull()
+    expect(idOf(nextCard(deck, p, t))).toBe('a|pt-en')
+  })
+
+  it('at 03:40 a learning card due 04:05 is still offered at 03:45 (before the new day)', () => {
+    const p = fresh(0)
+    p.cards['a|pt-en'] = learningCard('2026-12-05T04:05:00', '2026-12-05T03:30:00', '2026-12-04')
+    const now = at('2026-12-05T03:40:00')
+    expect(nextCard(deck, p, now)).toBeNull()
+    const t = nextAvailableAt(deck, p, now)!
+    expect(t).toEqual(at('2026-12-05T03:45:00'))
+    expect(idOf(nextCard(deck, p, t))).toBe('a|pt-en')
+  })
+
+  it('is null when the next learning card only comes after the next day start', () => {
+    const p = fresh(0)
+    p.cards['a|pt-en'] = learningCard('2026-12-05T09:00:00', '2026-12-04T09:50:00', '2026-12-04')
+    expect(nextAvailableAt(deck, p, D1)).toBeNull()
+  })
+
+  it('ignores learning cards held back by the sibling rule', () => {
+    const p = fresh(0)
+    p.cards['a|en-pt'] = learningCard('2026-12-04T11:00:00', '2026-12-04T09:00:00', '2026-12-03')
+    p.cards['a|pt-en'] = { ...learningCard('2026-12-20T10:00:00', '2026-12-04T09:30:00', '2026-12-03'), state: 2 }
+    expect(nextAvailableAt(deck, p, D1)).toBeNull()
+  })
+
+  it('is null with nothing left', () => {
+    expect(nextAvailableAt(deck, fresh(0), D1)).toBeNull()
   })
 })

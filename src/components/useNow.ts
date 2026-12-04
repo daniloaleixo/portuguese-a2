@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 
 /** The current time, refreshed every `intervalMs` and whenever the app comes back to the foreground. */
-export function useNow(intervalMs: number): [Date, (d: Date) => void] {
+export function useNow(intervalMs: number): Date {
   const [now, setNow] = useState(() => new Date())
   useEffect(() => {
     const tick = () => setNow(new Date())
@@ -17,5 +17,5 @@ export function useNow(intervalMs: number): [Date, (d: Date) => void] {
       document.removeEventListener('visibilitychange', onVisible)
     }
   }, [intervalMs])
-  return [now, setNow]
+  return now
 }

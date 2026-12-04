@@ -6,8 +6,7 @@ import type { Progress } from '@/lib/storage/schema'
 
 export type QueueCard = { word: Word; dir: Direction; id: CardId }
 
-/** nextCard offers a learning card this early when nothing else is left. */
-export const EARLY_LEARNING_MS = 20 * 60_000
+const EARLY_LEARNING_MS = 20 * 60_000
 
 const other = (dir: Direction): Direction => (dir === 'pt-en' ? 'en-pt' : 'pt-en')
 const isLearning = (c: StoredCard) => c.state === 1 || c.state === 3
@@ -30,6 +29,13 @@ function seenCards(deck: Deck, p: Progress): Array<QueueCard & { card: StoredCar
     }
   }
   return out
+}
+
+const byDue = (a: { card: StoredCard }, b: { card: StoredCard }) => dueMs(a.card) - dueMs(b.card)
+
+/** Learning cards not held back by the sibling rule, earliest due first. */
+function learningQueue(p: Progress, seen: Array<QueueCard & { card: StoredCard }>, today: string) {
+  return seen.filter((c) => isLearning(c.card) && !siblingBlocked(p, c.word, c.dir, today)).sort(byDue)
 }
 
 /** New cards allowed right now, in offer order: eligible en-pt first, then unseen pt-en. */
@@ -58,12 +64,9 @@ export function nextCard(deck: Deck, p: Progress, now: Date): QueueCard | null {
   const endOfDay = nextDayStart(now).getTime()
   const t = now.getTime()
   const seen = seenCards(deck, p)
-  const byDue = (a: { card: StoredCard }, b: { card: StoredCard }) => dueMs(a.card) - dueMs(b.card)
   const strip = ({ word, dir, id }: QueueCard): QueueCard => ({ word, dir, id })
 
-  const learning = seen
-    .filter((c) => isLearning(c.card) && !siblingBlocked(p, c.word, c.dir, today))
-    .sort(byDue)
+  const learning = learningQueue(p, seen, today)
   const learningDue = learning.find((c) => dueMs(c.card) <= t)
   if (learningDue) return strip(learningDue)
 
@@ -78,6 +81,18 @@ export function nextCard(deck: Deck, p: Progress, now: Date): QueueCard | null {
   const early = learning[0]
   if (early && dueMs(early.card) - t <= EARLY_LEARNING_MS) return strip(early)
   return null
+}
+
+/**
+ * When nextCard will next have a card: `now` if it has one already, else the moment the earliest
+ * learning card comes within the early window, if that is before the next day start; else null.
+ */
+export function nextAvailableAt(deck: Deck, p: Progress, now: Date): Date | null {
+  if (nextCard(deck, p, now)) return now
+  const early = learningQueue(p, seenCards(deck, p), studyDay(now))[0]
+  if (!early) return null
+  const at = dueMs(early.card) - EARLY_LEARNING_MS
+  return at < nextDayStart(now).getTime() ? new Date(at) : null
 }
 
 /**

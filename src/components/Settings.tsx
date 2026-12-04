@@ -1,7 +1,8 @@
 'use client'
 
 import { useRef, useState, type ChangeEvent } from 'react'
-import { backupFile, parseBackup } from '@/lib/storage/backup'
+import { saveBackup } from '@/lib/download-backup'
+import { parseBackup } from '@/lib/storage/backup'
 import { ProgressError, type Progress } from '@/lib/storage/schema'
 
 type Update = (fn: (p: Progress) => Progress) => void
@@ -14,22 +15,6 @@ type Props = {
 
 const MIN_NEW = 1
 const MAX_NEW = 100
-
-/** Downloads a backup file of `progress` and records the time. Call from a tap handler. */
-export function downloadBackup(progress: Progress, update: Update): void {
-  const now = new Date()
-  const { filename, json } = backupFile(progress, now)
-  const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }))
-  const a = document.createElement('a')
-  a.href = url
-  a.download = filename
-  document.body.appendChild(a)
-  a.click()
-  a.remove()
-  // Revoke later: some browsers read the URL after click() returns.
-  window.setTimeout(() => URL.revokeObjectURL(url), 60_000)
-  update((p) => ({ ...p, lastBackupAt: now.toISOString() }))
-}
 
 const cardCount = (p: Progress) => Object.keys(p.cards).length
 
@@ -54,9 +39,11 @@ export function Settings({ progress, update, onBack }: Props) {
     if (clamped !== progress.settings.newPerDay) setNewPerDay(clamped)
   }
 
-  function onBackup() {
-    downloadBackup(progress, update)
-    setMessage({ kind: 'ok', text: 'Backup downloaded. Keep the file somewhere safe.' })
+  async function onBackup() {
+    setMessage(null)
+    if (await saveBackup(progress, update)) {
+      setMessage({ kind: 'ok', text: 'Backup saved. Keep the file somewhere safe.' })
+    }
   }
 
   async function onFile(e: ChangeEvent<HTMLInputElement>) {
@@ -119,7 +106,7 @@ export function Settings({ progress, update, onBack }: Props) {
       </section>
 
       <section className="card-list">
-        <button type="button" className="btn btn-wide" onClick={onBackup}>
+        <button type="button" className="btn btn-wide" onClick={() => void onBackup()}>
           Back up progress
         </button>
         <button type="button" className="btn btn-wide" onClick={() => fileInput.current?.click()}>
