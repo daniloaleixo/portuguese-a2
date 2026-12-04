@@ -43,6 +43,8 @@ describe('isIosNonSafari', () => {
     expect(isIosNonSafari(IPHONE_CHROME)).toBe(true)
     expect(isIosNonSafari(IPHONE_FIREFOX)).toBe(true)
     expect(isIosNonSafari('... EdgiOS/130 ...')).toBe(true)
+    expect(isIosNonSafari('... GSA/300.0 Mobile/15E148 Safari/604.1')).toBe(true)
+    expect(isIosNonSafari('... Mobile/15E148 DuckDuckGo/7 Safari/605.1.15')).toBe(true)
   })
   it('false for Safari, Android and Mac', () => {
     expect(isIosNonSafari(IPHONE_SAFARI)).toBe(false)

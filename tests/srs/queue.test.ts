@@ -184,7 +184,7 @@ describe('dueToday / remaining with both directions due', () => {
 
 describe('01:30 belongs to the previous study day', () => {
   it('sibling rule uses the study day', () => {
-    let p = applyRating(fresh(15), 'a|pt-en', 4, at('2026-12-05T01:30:00'))
+    const p = applyRating(fresh(15), 'a|pt-en', 4, at('2026-12-05T01:30:00'))
     expect(p.studyDays).toEqual(['2026-12-04'])
     p.cards['a|en-pt'] = { ...p.cards['a|pt-en'], state: 2, due: at('2026-12-04T08:00:00').toISOString(), introducedOn: '2026-12-03' }
     // 03:00 is still study day 12-04: a|en-pt blocked

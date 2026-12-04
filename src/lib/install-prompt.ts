@@ -1,40 +1,49 @@
 'use client'
 
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useSyncExternalStore } from 'react'
 
 type BeforeInstallPromptEvent = Event & {
   prompt(): Promise<void>
   userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>
 }
 
-export function useInstallPrompt(): { canInstall: boolean; install(): Promise<void> } {
-  const eventRef = useRef<BeforeInstallPromptEvent | null>(null)
-  const [canInstall, setCanInstall] = useState(false)
+// The event can fire before any component mounts, so capture it at module level.
+let deferred: BeforeInstallPromptEvent | null = null
+const listeners = new Set<() => void>()
 
-  useEffect(() => {
-    const onPrompt = (e: Event) => {
-      e.preventDefault()
-      eventRef.current = e as BeforeInstallPromptEvent
-      setCanInstall(true)
-    }
-    const onInstalled = () => {
-      eventRef.current = null
-      setCanInstall(false)
-    }
-    window.addEventListener('beforeinstallprompt', onPrompt)
-    window.addEventListener('appinstalled', onInstalled)
-    return () => {
-      window.removeEventListener('beforeinstallprompt', onPrompt)
-      window.removeEventListener('appinstalled', onInstalled)
-    }
-  }, [])
+function set(e: BeforeInstallPromptEvent | null) {
+  deferred = e
+  listeners.forEach((l) => l())
+}
+
+if (typeof window !== 'undefined') {
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault()
+    set(e as BeforeInstallPromptEvent)
+  })
+  window.addEventListener('appinstalled', () => set(null))
+}
+
+function subscribe(l: () => void): () => void {
+  listeners.add(l)
+  return () => listeners.delete(l)
+}
+
+const getSnapshot = () => deferred !== null
+const getServerSnapshot = () => false
+
+export function useInstallPrompt(): { canInstall: boolean; install(): Promise<void> } {
+  const canInstall = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot)
 
   const install = useCallback(async () => {
-    const e = eventRef.current
+    const e = deferred
     if (!e) return
-    eventRef.current = null
-    setCanInstall(false)
-    await e.prompt()
+    set(null)
+    try {
+      await e.prompt()
+    } catch {
+      // prompt() can reject if it was already used or not user-initiated; nothing to recover.
+    }
   }, [])
 
   return { canInstall, install }
