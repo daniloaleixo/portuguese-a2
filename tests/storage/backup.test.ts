@@ -13,6 +13,9 @@ describe('backup', () => {
   it('names the file by local date', () => {
     expect(backupFile(p, new Date(2026, 11, 4, 15)).filename).toBe('portugues-progress-2026-12-04.json')
   })
+  it('uses the local calendar date at 01:30, not the study day', () => {
+    expect(backupFile(p, new Date(2026, 11, 4, 1, 30)).filename).toBe('portugues-progress-2026-12-04.json')
+  })
   it('round-trips', () => {
     const { json } = backupFile(p, new Date())
     expect(parseBackup(json)).toEqual(p)

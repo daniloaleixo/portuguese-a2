@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { emptyProgress, STORAGE_KEY } from '@/lib/storage/schema'
+import { emptyProgress, ProgressError, STORAGE_KEY } from '@/lib/storage/schema'
 import { loadProgress, saveProgress } from '@/lib/storage/store'
 import { fakeStorage } from './fakeStorage'
 
@@ -50,13 +50,13 @@ describe('loadProgress', () => {
     loadProgress(s, new Date('2026-12-04T10:00:01Z'))
     expect(s.map.size).toBe(3)
   })
-  it('returns rescuedKey null and still leaves the original if the rescue write fails', () => {
+  it('throws ProgressError and leaves the original if the rescue write fails', () => {
     const s = fakeStorage({ [STORAGE_KEY]: '{oops' })
     s.setItem = () => { throw new DOMException('full', 'QuotaExceededError') }
-    const r = loadProgress(s, now)
-    expect(r.rescuedKey).toBeNull()
-    expect(r.progress).toEqual(emptyProgress(now))
+    expect(() => loadProgress(s, now)).toThrow(ProgressError)
+    expect(() => loadProgress(s, now)).toThrow("couldn't make a safe copy")
     expect(s.map.get(STORAGE_KEY)).toBe('{oops')
+    expect(s.map.size).toBe(1)
   })
 })
 
