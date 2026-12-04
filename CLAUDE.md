@@ -24,7 +24,10 @@ An Anki-style flashcard website for one learner studying **Brazilian Portuguese 
 ## Workflow
 
 - Use `npm run lint`, not `npx eslint`.
-- `npm run build` runs `prebuild` (`scripts/build-cards.ts`: writes `src/generated/deck.json` and `data/order.txt`, and fails on Vercel if `order.txt` is stale) and `postbuild` (`scripts/sw-manifest.ts`: writes `out/sw.js` with the precache list). A custom build command that skips them breaks offline mode.
+- `npm run build` runs `prebuild` (`scripts/build-cards.ts`: writes `src/generated/deck.json` and `data/order.txt`, and fails on Vercel if `order.txt` is stale) and `postbuild` (`scripts/sw-manifest.ts`: writes `out/sw.js` with the precache list and build id). A custom build command must run both:
+  - Skipping `prebuild` fails the build on a fresh checkout, because `src/generated/deck.json` is gitignored and the app imports it.
+  - Skipping `postbuild` ships `public/sw.js` unchanged: the template, with no precache list, so the app doesn't work offline.
+- `npm run dev` runs `predev` (the same `scripts/build-cards.ts`) first, so it works on a fresh clone.
 - `npm run cards` regenerates `deck.json` and `data/order.txt`; commit `order.txt`.
 - After adding words, run `.venv/bin/python scripts/build_deck.py` to generate audio into `public/audio/`, then commit the new clips.
 - Progress storage code is in `src/lib/storage/`.

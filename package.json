@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "tsx scripts/build-cards.ts",
     "dev": "next dev",
     "cards": "tsx scripts/build-cards.ts",
     "prebuild": "tsx scripts/build-cards.ts",

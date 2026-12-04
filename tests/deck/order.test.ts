@@ -12,3 +12,7 @@ test('mergeOrder keeps positions, drops removed, appends new', () => {
 test('mergeOrder compares lowercased', () => {
   expect(mergeOrder(['Oi'], [['oi']])).toEqual(['oi'])
 })
+
+test('mergeOrder dedupes kept headwords that differ only in case', () => {
+  expect(mergeOrder(['Oi', 'casa', 'oi', 'OI'], [['oi', 'casa']])).toEqual(['oi', 'casa'])
+})

@@ -17,6 +17,7 @@ function fail(errors: string[]): never {
 }
 
 const files = fs.readdirSync(WORDS_DIR).filter((f) => f.endsWith('.tsv')).sort()
+if (files.length === 0) fail([`no .tsv files in ${path.relative(ROOT, WORDS_DIR)}`])
 const errors: string[] = []
 const byTopic: Omit<Word, 'wordAudio' | 'sentenceAudio'>[][] = []
 const seen = new Map<string, string>()

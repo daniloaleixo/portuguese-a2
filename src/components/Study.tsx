@@ -26,6 +26,8 @@ const GRADES: Array<{ grade: Grade; name: string; cls: string }> = [
 const WAIT_CHECK_MS = 15_000
 /** Grade taps this soon after "Show answer" are ignored: a double tap must not rate the card. */
 const REVEAL_GUARD_MS = 300
+/** "Show answer" taps this soon after a rating are ignored: a double tap must not reveal the next card. */
+const RATE_GUARD_MS = 300
 
 export function Study({ deck, progress, update, player, onExit }: Props) {
   const [now, setNow] = useState(() => new Date())
@@ -34,6 +36,7 @@ export function Study({ deck, progress, update, player, onExit }: Props) {
   const [done, setDone] = useState(0)
   const [turn, setTurn] = useState(0) // bumps on every new card, even if the same card repeats
   const revealedAt = useRef(0)
+  const ratedAt = useRef(0)
 
   const play = useCallback((file: string) => {
     player.play(file).catch(() => {}) // a failed clip must never break studying
@@ -72,6 +75,7 @@ export function Study({ deck, progress, update, player, onExit }: Props) {
 
   function rate(grade: Grade) {
     if (!current || Date.now() - revealedAt.current < REVEAL_GUARD_MS) return
+    ratedAt.current = Date.now()
     const t = new Date()
     const id = current.id
     let next: Progress = progress
@@ -84,6 +88,7 @@ export function Study({ deck, progress, update, player, onExit }: Props) {
   }
 
   function reveal() {
+    if (Date.now() - ratedAt.current < RATE_GUARD_MS) return
     revealedAt.current = Date.now()
     setNow(new Date())
     setRevealed(true)

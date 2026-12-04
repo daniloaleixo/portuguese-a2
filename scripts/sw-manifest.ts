@@ -12,6 +12,7 @@ function walk(dir: string): string[] {
 }
 
 // Pure list-and-hash logic: '/', every file under _next/static, manifest and icons. Never audio.
+// The build id hashes each URL's name and file content ('/' is index.html).
 export function buildPrecache(outDir: string): { urls: string[]; buildId: string } {
   const urls = ['/']
   const staticDir = path.join(outDir, '_next', 'static')
@@ -20,7 +21,15 @@ export function buildPrecache(outDir: string): { urls: string[]; buildId: string
   }
   for (const f of ROOT_FILES) if (fs.existsSync(path.join(outDir, f))) urls.push('/' + f)
   urls.sort()
-  const buildId = crypto.createHash('sha1').update(urls.join('\n')).digest('hex').slice(0, 10)
+  // Hash names and contents, so a file rebuilt under the same name still changes the build id.
+  const hash = crypto.createHash('sha1')
+  for (const url of urls) {
+    hash.update(url + '\n')
+    const file = path.join(outDir, url === '/' ? 'index.html' : url.slice(1))
+    if (fs.existsSync(file)) hash.update(fs.readFileSync(file))
+    hash.update('\n')
+  }
+  const buildId = hash.digest('hex').slice(0, 10)
   return { urls, buildId }
 }
 

@@ -11,9 +11,14 @@ function isIos(userAgent: string, maxTouchPoints: number): boolean {
   return /Macintosh/.test(userAgent) && maxTouchPoints > 1
 }
 
-/** iOS browsers other than Safari (Chrome, Firefox, Edge...). Only Safari can add to the home screen. */
+/**
+ * iOS browsers other than Safari (Chrome, Firefox, Edge...) and in-app browsers (Instagram, Gmail...),
+ * which on iPhone/iPad have no `Safari/` token. Only Safari can add to the home screen.
+ * The home-screen app also lacks `Safari/`, but it never reaches this check: needsIosInstall is false there.
+ */
 export function isIosNonSafari(userAgent: string): boolean {
-  return /CriOS|FxiOS|EdgiOS|OPiOS|OPT\/|DuckDuckGo|GSA\//.test(userAgent)
+  if (/CriOS|FxiOS|EdgiOS|OPiOS|OPT\/|DuckDuckGo|GSA\//.test(userAgent)) return true
+  return /iPhone|iPad|iPod/.test(userAgent) && !/Safari\//.test(userAgent)
 }
 
 /** True when the page runs in iOS (any browser) outside the installed home-screen app. */

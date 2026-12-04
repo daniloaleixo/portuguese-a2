@@ -21,7 +21,7 @@ const player = createPlayer()
 type Screen = 'home' | 'study' | 'settings'
 
 function Main() {
-  const { ready, progress, rescuedKey, error, update } = useProgress()
+  const { ready, progress, rescued, error, update } = useProgress()
   const [screen, setScreen] = useState<Screen>('home')
 
   // Same markup on the server and the first client render.
@@ -38,13 +38,13 @@ function Main() {
         (screen === 'study' ? (
           <Study deck={deck} progress={progress} update={update} player={player} onExit={() => setScreen('home')} />
         ) : screen === 'settings' ? (
-          <Settings progress={progress} update={update} onBack={() => setScreen('home')} />
+          <Settings progress={progress} update={update} rescued={rescued} onBack={() => setScreen('home')} />
         ) : (
           <Home
             deck={deck}
             progress={progress}
             update={update}
-            rescued={rescuedKey !== null}
+            rescued={rescued.length > 0}
             onStudy={() => {
               player.unlock() // synchronously inside the tap, before any state change
               setScreen('study')

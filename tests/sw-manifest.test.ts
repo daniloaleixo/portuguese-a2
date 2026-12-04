@@ -33,6 +33,20 @@ describe('buildPrecache', () => {
     touch('_next/static/chunks/c.js')
     expect(buildPrecache(dir).buildId).not.toBe(a)
   })
+  it('changes the build id when a file changes content but not name', () => {
+    const a = buildPrecache(dir).buildId
+    touch('_next/static/chunks/a.js', 'y')
+    expect(buildPrecache(dir).buildId).not.toBe(a)
+    touch('index.html', 'new page')
+    const b = buildPrecache(dir).buildId
+    touch('index.html', 'newer page')
+    expect(buildPrecache(dir).buildId).not.toBe(b)
+  })
+  it('ignores audio content for the build id', () => {
+    const a = buildPrecache(dir).buildId
+    touch('audio/ptbr_x.mp3', 'other')
+    expect(buildPrecache(dir).buildId).toBe(a)
+  })
   it('writes sw.js with both placeholders replaced', () => {
     const tpl = path.join(dir, 'tpl.js')
     fs.writeFileSync(tpl, 'const L = self.__PRECACHE; const B = self.__BUILD_ID')

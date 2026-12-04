@@ -71,6 +71,60 @@ describe('useProgress', () => {
     expect(result.current.progress).not.toBeNull()
   })
 
+  it('lists rescue copies from earlier sessions, even when the current progress loads cleanly', () => {
+    const old = `${STORAGE_KEY}.rescued-2026-11-01T10:00:00.000Z`
+    localStorage.setItem(old, '{old')
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(emptyProgress(new Date('2026-12-01T10:00:00Z'))))
+    const { result } = renderHook(() => useProgress())
+    expect(result.current.rescuedKey).toBeNull()
+    expect(result.current.rescued).toEqual([{ key: old, raw: '{old' }])
+  })
+
+  it('lists the rescue copy made in this session, and keeps it after a save', () => {
+    localStorage.setItem(STORAGE_KEY, '{not json')
+    const { result } = renderHook(() => useProgress())
+    expect(result.current.rescued).toEqual([{ key: result.current.rescuedKey, raw: '{not json' }])
+    act(() => result.current.update((p) => ({ ...p, studyDays: ['2026-12-04'] })))
+    expect(result.current.rescued).toHaveLength(1)
+    expect(localStorage.getItem(result.current.rescuedKey!)).toBe('{not json')
+  })
+
+  it('update applies the change to the freshest progress saved by another tab', () => {
+    const { result } = renderHook(() => useProgress())
+    const other = { ...emptyProgress(new Date('2026-12-01T10:00:00Z')), studyDays: ['2026-12-01'] }
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(other)) // another tab saved meanwhile
+    act(() => result.current.update((p) => ({ ...p, settings: { ...p.settings, newPerDay: 30 } })))
+    const stored = JSON.parse(localStorage.getItem(STORAGE_KEY)!)
+    expect(stored.studyDays).toEqual(['2026-12-01'])
+    expect(stored.settings.newPerDay).toBe(30)
+    expect(result.current.progress?.studyDays).toEqual(['2026-12-01'])
+  })
+
+  it('update keeps in-memory progress and rescues stored data that became unreadable before saving', () => {
+    const { result } = renderHook(() => useProgress())
+    act(() => result.current.update((p) => ({ ...p, studyDays: ['2026-12-02'] })))
+    localStorage.setItem(STORAGE_KEY, '{garbage')
+    act(() => result.current.update((p) => ({ ...p, settings: { ...p.settings, newPerDay: 30 } })))
+    expect(result.current.progress?.studyDays).toEqual(['2026-12-02'])
+    expect(result.current.rescued.map((r) => r.raw)).toEqual(['{garbage'])
+    expect(JSON.parse(localStorage.getItem(STORAGE_KEY)!).settings.newPerDay).toBe(30)
+  })
+
+  it('update never overwrites unreadable stored data it could not copy', () => {
+    const { result } = renderHook(() => useProgress())
+    localStorage.setItem(STORAGE_KEY, '{garbage')
+    const realSet = Storage.prototype.setItem
+    vi.spyOn(Storage.prototype, 'setItem').mockImplementation(function (this: Storage, k: string, v: string) {
+      if (k.includes('.rescued-')) throw new DOMException('full', 'QuotaExceededError')
+      realSet.call(this, k, v)
+    })
+    act(() => result.current.update((p) => ({ ...p, studyDays: ['2026-12-02'] })))
+    vi.restoreAllMocks()
+    expect(localStorage.getItem(STORAGE_KEY)).toBe('{garbage')
+    expect(result.current.progress?.studyDays).toEqual(['2026-12-02'])
+    expect(result.current.error).toBe("Couldn't save your progress on this device.")
+  })
+
   it('when loading fails it shows the error and never saves', () => {
     localStorage.setItem(STORAGE_KEY, '{not json')
     const setItem = vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {

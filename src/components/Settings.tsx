@@ -1,15 +1,18 @@
 'use client'
 
 import { useRef, useState, type ChangeEvent } from 'react'
-import { saveBackup } from '@/lib/download-backup'
+import { SAVE_FAILED_MESSAGE, saveBackup, saveRescued } from '@/lib/download-backup'
 import { parseBackup } from '@/lib/storage/backup'
 import { ProgressError, type Progress } from '@/lib/storage/schema'
+import type { Rescued } from '@/lib/storage/store'
 
 type Update = (fn: (p: Progress) => Progress) => void
 
 type Props = {
   progress: Progress
   update: Update
+  /** Rescue copies on this device; "Save rescued data" shows while there are any. */
+  rescued: Rescued[]
   onBack(): void
 }
 
@@ -18,7 +21,7 @@ const MAX_NEW = 100
 
 const cardCount = (p: Progress) => Object.keys(p.cards).length
 
-export function Settings({ progress, update, onBack }: Props) {
+export function Settings({ progress, update, rescued, onBack }: Props) {
   const [newText, setNewText] = useState(String(progress.settings.newPerDay))
   const [pending, setPending] = useState<Progress | null>(null)
   const [message, setMessage] = useState<{ kind: 'ok' | 'error'; text: string } | null>(null)
@@ -41,9 +44,16 @@ export function Settings({ progress, update, onBack }: Props) {
 
   async function onBackup() {
     setMessage(null)
-    if (await saveBackup(progress, update)) {
-      setMessage({ kind: 'ok', text: 'Backup saved. Keep the file somewhere safe.' })
-    }
+    const result = await saveBackup(progress, update)
+    if (result === 'saved') setMessage({ kind: 'ok', text: 'Backup saved. Keep the file somewhere safe.' })
+    if (result === 'failed') setMessage({ kind: 'error', text: SAVE_FAILED_MESSAGE })
+  }
+
+  async function onSaveRescued() {
+    setMessage(null)
+    const result = await saveRescued(rescued)
+    if (result === 'saved') setMessage({ kind: 'ok', text: 'Rescued data saved. Please send the file to Danilo.' })
+    if (result === 'failed') setMessage({ kind: 'error', text: SAVE_FAILED_MESSAGE })
   }
 
   async function onFile(e: ChangeEvent<HTMLInputElement>) {
@@ -112,6 +122,11 @@ export function Settings({ progress, update, onBack }: Props) {
         <button type="button" className="btn btn-wide" onClick={() => fileInput.current?.click()}>
           Restore from backup
         </button>
+        {rescued.length > 0 && (
+          <button type="button" className="btn btn-wide" onClick={() => void onSaveRescued()}>
+            Save rescued data
+          </button>
+        )}
         <input ref={fileInput} type="file" accept=".json,application/json" hidden onChange={onFile} />
         <p className="muted small">
           {progress.lastBackupAt

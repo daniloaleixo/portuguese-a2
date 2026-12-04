@@ -1,20 +1,30 @@
 'use client'
 
 import { useEffect, useState, useSyncExternalStore } from 'react'
-import { ProgressError, type Progress } from '@/lib/storage/schema'
-import { loadProgress, saveProgress } from '@/lib/storage/store'
+import { migrate, ProgressError, STORAGE_KEY, type Progress } from '@/lib/storage/schema'
+import { listRescued, loadProgress, rescueRaw, saveProgress, type Rescued } from '@/lib/storage/store'
 
 export type ProgressState = {
   ready: boolean
   progress: Progress | null
   rescuedKey: string | null
+  /** Every rescue copy on this device, from this session or earlier ones. */
+  rescued: Rescued[]
   /** A message for the learner when loading or saving failed. */
   error: string | null
 }
 
-const INITIAL: ProgressState = { ready: false, progress: null, rescuedKey: null, error: null }
+const INITIAL: ProgressState = { ready: false, progress: null, rescuedKey: null, rescued: [], error: null }
 const LOAD_FAILED = "We couldn't open your saved progress. Nothing was changed."
 const SAVE_FAILED = "Couldn't save your progress on this device."
+
+function safeListRescued(): Rescued[] {
+  try {
+    return listRescued(window.localStorage)
+  } catch {
+    return []
+  }
+}
 
 /**
  * Holds progress outside React so loading can happen in an effect without setState there.
@@ -41,10 +51,11 @@ function createProgressStore() {
       loadStarted = true
       try {
         const { progress, rescuedKey } = loadProgress(window.localStorage, new Date())
-        set({ ready: true, progress, rescuedKey, error: null })
+        set({ ready: true, progress, rescuedKey, rescued: safeListRescued(), error: null })
       } catch (e) {
         // progress stays null, so update() can never overwrite the stored data this session.
-        set({ ready: true, progress: null, rescuedKey: null, error: e instanceof ProgressError ? e.message : LOAD_FAILED })
+        const error = e instanceof ProgressError ? e.message : LOAD_FAILED
+        set({ ready: true, progress: null, rescuedKey: null, rescued: safeListRescued(), error })
         return
       }
       try {
@@ -54,16 +65,40 @@ function createProgressStore() {
       }
     },
 
+    /**
+     * Applies `fn` to the freshest valid stored progress, so a change made in another tab isn't lost.
+     * If the stored value is unreadable, `fn` applies to the in-memory progress, and the stored value is
+     * overwritten only once a rescue copy of it exists. If it can't be read or copied, nothing is saved.
+     */
     update(fn: (p: Progress) => Progress) {
       if (!state.progress) return
-      const progress = fn(state.progress)
-      let error: string | null = null
+      const ls = window.localStorage
+      let base = state.progress
+      let rescued = state.rescued
+      let canSave = true
       try {
-        saveProgress(window.localStorage, progress)
+        const raw = ls.getItem(STORAGE_KEY)
+        if (raw !== null) {
+          try {
+            base = migrate(JSON.parse(raw))
+          } catch {
+            rescueRaw(ls, raw, new Date())
+            rescued = safeListRescued()
+          }
+        }
       } catch {
-        error = SAVE_FAILED
+        canSave = false
       }
-      set({ ...state, progress, error })
+      const progress = fn(base)
+      let error: string | null = canSave ? null : SAVE_FAILED
+      if (canSave) {
+        try {
+          saveProgress(ls, progress)
+        } catch {
+          error = SAVE_FAILED
+        }
+      }
+      set({ ...state, progress, rescued, error })
     },
   }
 }

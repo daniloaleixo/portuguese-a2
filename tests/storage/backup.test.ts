@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { backupFile, parseBackup } from '@/lib/storage/backup'
+import { backupFile, parseBackup, rescuedFile } from '@/lib/storage/backup'
 import { emptyProgress, ProgressError } from '@/lib/storage/schema'
 
 const p = emptyProgress(new Date('2026-12-04T10:00:00Z'))
@@ -36,5 +36,14 @@ describe('backup', () => {
   it('rejects the whole file when one card is malformed', () => {
     const bad = { ...p, cards: { ...p.cards, 'x|pt-en': { ...p.cards['casa|pt-en'], state: 7 } } }
     expect(() => parseBackup(JSON.stringify(bad))).toThrow(ProgressError)
+  })
+})
+
+describe('rescuedFile', () => {
+  it('names the file by local date and holds the raw strings verbatim', () => {
+    const rescued = [{ key: 'ptbr-flashcards.rescued-2026-12-01T10:00:00.000Z', raw: '{oops' }]
+    const f = rescuedFile(rescued, new Date(2026, 11, 4, 1, 30))
+    expect(f.filename).toBe('portugues-rescued-2026-12-04.json')
+    expect(JSON.parse(f.json)).toEqual({ rescued })
   })
 })
