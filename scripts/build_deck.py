@@ -25,7 +25,7 @@ import genanki
 ROOT = Path(__file__).resolve().parent.parent
 WORDS_DIR = ROOT / "data" / "words"
 BUILD_DIR = ROOT / "build"
-AUDIO_DIR = BUILD_DIR / "audio"
+AUDIO_DIR = ROOT / "public" / "audio"
 
 DECK_NAME = "Português BR A1–A2"
 DECK_FILE = BUILD_DIR / "portugues-br-a1-a2.apkg"

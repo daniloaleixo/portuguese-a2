@@ -3,3 +3,9 @@ build/
 __pycache__/
 *.apkg
 .superpowers/
+node_modules/
+.next/
+out/
+src/generated/
+next-env.d.ts
+*.tsbuildinfo
