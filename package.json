@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "cards": "tsx scripts/build-cards.ts",
     "prebuild": "tsx scripts/build-cards.ts",
     "build": "next build",
     "start": "npx serve out",
