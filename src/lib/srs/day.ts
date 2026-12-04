@@ -26,3 +26,9 @@ function utcDay(s: string): number {
 export function daysBetween(a: string, b: string): number {
   return Math.round((utcDay(b) - utcDay(a)) / 86_400_000)
 }
+
+/** The YYYY-MM-DD string one calendar day before `day`. */
+export function previousDay(day: string): string {
+  const [y, m, d] = day.split('-').map(Number)
+  return new Date(Date.UTC(y, m - 1, d - 1)).toISOString().slice(0, 10)
+}

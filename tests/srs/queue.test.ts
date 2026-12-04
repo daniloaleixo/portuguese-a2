@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import type { Deck, Word } from '@/lib/deck/types'
 import { cardId } from '@/lib/deck/types'
 import { emptyProgress, type Progress } from '@/lib/storage/schema'
-import { applyRating, nextCard, remaining } from '@/lib/srs/queue'
+import { applyRating, dueToday, nextCard, remaining } from '@/lib/srs/queue'
 
 const w = (pt: string): Word => ({
   pt, en: pt + '-en', pos: 'noun', gender: '', sentencePt: '', sentenceEn: '', topic: 't', wordAudio: '', sentenceAudio: '',
@@ -25,12 +25,12 @@ describe('new cards and direction order', () => {
   })
 
   it('never offers en-pt on the day pt-en was introduced', () => {
-    let p = fresh(1)
-    p = applyRating(p, 'a|pt-en', 4, D1)
-    expect(nextCard(deck, p, D1)).toBeNull()
-    p = fresh(15)
-    p = applyRating(p, 'a|pt-en', 4, D1)
+    const p = applyRating(fresh(15), 'a|pt-en', 4, D1)
     expect(idOf(nextCard(deck, p, D1))).toBe('b|pt-en')
+    let q = p
+    for (const id of ['b|pt-en', 'c|pt-en', 'd|pt-en', 'e|pt-en'] as const) q = applyRating(q, id, 4, D1)
+    // plenty of limit left, but a|en-pt must not be offered on the introduction day
+    expect(nextCard(deck, q, D1)).toBeNull()
   })
 
   it('offers en-pt next day before later words pt-en, counting toward the limit', () => {
@@ -78,8 +78,9 @@ describe('priority', () => {
   })
 
   it('Again re-queues the same card after a minute', () => {
-    let p = fresh(1)
+    let p = fresh(15)
     p = applyRating(p, 'a|pt-en', 1, D1)
+    expect(idOf(nextCard(deck, p, D1))).toBe('b|pt-en')
     const later = new Date(D1.getTime() + 61_000)
     expect(idOf(nextCard(deck, p, later))).toBe('a|pt-en')
   })
@@ -101,19 +102,30 @@ describe('sibling rule', () => {
     // make a|en-pt a due review today
     p.cards['a|en-pt'] = { ...p.cards['a|pt-en'], state: 2, due: at('2026-12-04T08:00:00').toISOString(), last_review: at('2026-12-02T10:00:00').toISOString(), introducedOn: '2026-12-02' }
     const now = at('2026-12-04T11:00:00')
-    expect(nextCard(deck, p, now)?.id).not.toBe('a|en-pt')
+    expect(idOf(nextCard(deck, p, now))).toBe('b|pt-en')
     // opposite: rate en-pt today, pt-en due review is held back
     let q = fresh()
     q.cards['a|pt-en'] = { ...p.cards['a|en-pt'] }
     q.cards['a|en-pt'] = { ...p.cards['a|en-pt'] }
     q = applyRating(q, 'a|en-pt', 3, D1)
-    expect(nextCard(deck, q, now)?.id).not.toBe('a|pt-en')
+    expect(idOf(nextCard(deck, q, now))).toBe('b|pt-en')
   })
 
   it('does not block the card itself', () => {
-    let p = fresh(1)
+    let p = fresh(15)
     p = applyRating(p, 'a|pt-en', 1, D1)
+    expect(idOf(nextCard(deck, p, D1))).toBe('b|pt-en')
     expect(idOf(nextCard(deck, p, new Date(D1.getTime() + 61_000)))).toBe('a|pt-en')
+  })
+
+  it('holds back a learning card whose sibling was reviewed on the same study day', () => {
+    // a|pt-en rated at 03:55 (study day 12-04) -> learning, due 04:05 on study day 12-05
+    let p = applyRating(fresh(15), 'a|pt-en', 1, at('2026-12-05T03:55:00'))
+    p.cards['a|pt-en'] = { ...p.cards['a|pt-en'], due: at('2026-12-05T04:05:00').toISOString() }
+    expect(idOf(nextCard(deck, p, at('2026-12-05T04:01:00')))).toBe('a|en-pt')
+    p = applyRating(p, 'a|en-pt', 3, at('2026-12-05T04:01:00'))
+    // pt-en is now learning-due but its sibling was reviewed today: held back
+    expect(idOf(nextCard(deck, p, at('2026-12-05T04:06:00')))).toBe('b|pt-en')
   })
 })
 
@@ -139,5 +151,45 @@ describe('remaining', () => {
     expect(remaining(deck, p, D1)).toBe(1 + 2) // learning + 2 new left
     p = applyRating(p, 'b|pt-en', 4, D1)
     expect(remaining(deck, p, D1)).toBe(1 + 1)
+  })
+})
+
+describe('dueToday / remaining with both directions due', () => {
+  const review = (due: string, last: string) => ({
+    due: at(due).toISOString(), stability: 5, difficulty: 5, scheduled_days: 3, learning_steps: 0, reps: 2, lapses: 0,
+    state: 2 as const, last_review: at(last).toISOString(), introducedOn: '2026-11-20',
+  })
+
+  it('counts a word once when both directions are due', () => {
+    const p = fresh(0)
+    p.cards['b|pt-en'] = review('2026-12-04T08:00:00', '2026-12-01T10:00:00')
+    p.cards['b|en-pt'] = review('2026-12-04T09:00:00', '2026-12-01T10:00:00')
+    const now = at('2026-12-04T10:00:00')
+    expect(dueToday(deck, p, now)).toBe(1)
+    expect(remaining(deck, p, now)).toBe(1)
+    expect(idOf(nextCard(deck, p, now))).toBe('b|pt-en')
+  })
+
+  it('counts only the card reviewed today (if still learning) when its sibling is held back', () => {
+    let p = fresh(0)
+    p.cards['b|en-pt'] = review('2026-12-04T08:00:00', '2026-12-01T10:00:00')
+    p.cards['b|pt-en'] = review('2026-12-04T08:00:00', '2026-12-01T10:00:00')
+    p = applyRating(p, 'b|pt-en', 1, D1)
+    expect(dueToday(deck, p, D1)).toBe(1)
+    expect(idOf(nextCard(deck, p, new Date(D1.getTime() + 61_000)))).toBe('b|pt-en')
+    p = applyRating(p, 'b|pt-en', 4, new Date(D1.getTime() + 61_000))
+    expect(dueToday(deck, p, new Date(D1.getTime() + 120_000))).toBe(0)
+  })
+})
+
+describe('01:30 belongs to the previous study day', () => {
+  it('sibling rule uses the study day', () => {
+    let p = applyRating(fresh(15), 'a|pt-en', 4, at('2026-12-05T01:30:00'))
+    expect(p.studyDays).toEqual(['2026-12-04'])
+    p.cards['a|en-pt'] = { ...p.cards['a|pt-en'], state: 2, due: at('2026-12-04T08:00:00').toISOString(), introducedOn: '2026-12-03' }
+    // 03:00 is still study day 12-04: a|en-pt blocked
+    expect(idOf(nextCard(deck, p, at('2026-12-05T03:00:00')))).toBe('b|pt-en')
+    // 05:00 is study day 12-05: no longer blocked, due review served
+    expect(idOf(nextCard(deck, p, at('2026-12-05T05:00:00')))).toBe('a|en-pt')
   })
 })

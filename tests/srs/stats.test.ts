@@ -19,6 +19,14 @@ describe('homeStats', () => {
     expect(homeStats(deck, p, at('2026-12-06T10:00:00')).streak).toBe(0)
   })
 
+  it('a rating at 01:30 counts as the previous day for the streak', () => {
+    let p = emptyProgress(at('2026-12-01T10:00:00'))
+    p.studyDays = ['2026-12-02', '2026-12-03']
+    p = applyRating(p, 'a|pt-en', 3, at('2026-12-05T01:30:00'))
+    expect(p.studyDays).toEqual(['2026-12-02', '2026-12-03', '2026-12-04'])
+    expect(homeStats(deck, p, at('2026-12-05T10:00:00')).streak).toBe(3)
+  })
+
   it('backup reminder', () => {
     const now = at('2026-12-30T10:00:00')
     const p = emptyProgress(at('2026-12-29T10:00:00'))

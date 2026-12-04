@@ -60,7 +60,9 @@ export function nextCard(deck: Deck, p: Progress, now: Date): QueueCard | null {
   const byDue = (a: { card: StoredCard }, b: { card: StoredCard }) => dueMs(a.card) - dueMs(b.card)
   const strip = ({ word, dir, id }: QueueCard): QueueCard => ({ word, dir, id })
 
-  const learning = seen.filter((c) => isLearning(c.card)).sort(byDue)
+  const learning = seen
+    .filter((c) => isLearning(c.card) && !siblingBlocked(p, c.word, c.dir, today))
+    .sort(byDue)
   const learningDue = learning.find((c) => dueMs(c.card) <= t)
   if (learningDue) return strip(learningDue)
 
@@ -77,16 +79,26 @@ export function nextCard(deck: Deck, p: Progress, now: Date): QueueCard | null {
   return null
 }
 
-export function remaining(deck: Deck, p: Progress, now: Date): number {
+/**
+ * Cards still to review today (learning and review cards due before the next day start),
+ * counting at most one card per word and none held back by the sibling rule.
+ */
+export function dueToday(deck: Deck, p: Progress, now: Date): number {
   const today = studyDay(now)
   const endOfDay = nextDayStart(now).getTime()
-  let n = newCardsToOffer(deck, p, now).length
-  for (const { word, dir, card } of seenCards(deck, p)) {
-    if (dueMs(card) >= endOfDay) continue
-    if (isLearning(card)) n++
-    else if (card.state === 2 && !siblingBlocked(p, word, dir, today)) n++
+  let n = 0
+  for (const word of deck.words) {
+    const due = (['pt-en', 'en-pt'] as const).some((dir) => {
+      const card = p.cards[cardId(word, dir)]
+      return !!card && card.state !== 0 && dueMs(card) < endOfDay && !siblingBlocked(p, word, dir, today)
+    })
+    if (due) n++
   }
   return n
+}
+
+export function remaining(deck: Deck, p: Progress, now: Date): number {
+  return dueToday(deck, p, now) + newCardsToOffer(deck, p, now).length
 }
 
 export function applyRating(p: Progress, id: CardId, grade: Grade, now: Date): Progress {
