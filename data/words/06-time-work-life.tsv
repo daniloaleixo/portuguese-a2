@@ -1,0 +1,211 @@
+pt	en	pos	gender	sentence_pt	sentence_en
+o dia	day	noun	m	Hoje é um dia muito bonito.	Today is a very beautiful day.
+a semana	week	noun	f	Eu vou à academia três vezes por semana.	I go to the gym three times a week.
+o mês	month	noun	m	No mês passado, nós mudamos de casa.	Last month, we moved house.
+o ano	year	noun	m	Minha filha faz dez anos amanhã.	My daughter turns ten tomorrow.
+o fim de semana	weekend	noun	m	O que você vai fazer no fim de semana?	What are you going to do on the weekend?
+a hora	hour, time (of day)	noun	f	Que horas são agora?	What time is it now?
+o minuto	minute	noun	m	O ônibus chega em cinco minutos.	The bus arrives in five minutes.
+o momento	moment	noun	m	Ela não pode falar neste momento.	She can't talk at the moment.
+a manhã	morning	noun	f	Eu sempre corro de manhã.	I always go running in the morning.
+a tarde	afternoon	noun	f	A gente tem aula à tarde.	We have class in the afternoon.
+a noite	night, evening	noun	f	Ontem à noite eu assisti a um filme.	Last night I watched a movie.
+a madrugada	early morning, small hours	noun	f	Ele chegou em casa de madrugada.	He got home in the small hours.
+o meio-dia	noon, midday	noun	m	O almoço é servido ao meio-dia.	Lunch is served at noon.
+a meia-noite	midnight	noun	f	A festa terminou à meia-noite.	The party ended at midnight.
+a segunda-feira	Monday	noun	f	Toda segunda-feira eu chego cedo ao trabalho.	Every Monday I get to work early.
+a terça-feira	Tuesday	noun	f	A reunião é na terça-feira de manhã.	The meeting is on Tuesday morning.
+a quarta-feira	Wednesday	noun	f	Na quarta-feira tem jogo do Brasil.	On Wednesday there's a Brazil game.
+a quinta-feira	Thursday	noun	f	Minha aula de inglês é na quinta-feira.	My English class is on Thursday.
+a sexta-feira	Friday	noun	f	Sexta-feira a gente vai sair para dançar.	On Friday we're going out dancing.
+o sábado	Saturday	noun	m	No sábado eu durmo até tarde.	On Saturday I sleep in late.
+o domingo	Sunday	noun	m	Aos domingos a família almoça junta.	On Sundays the family has lunch together.
+janeiro	January	noun	m	Minhas férias começam em janeiro.	My vacation starts in January.
+fevereiro	February	noun	m	O Carnaval geralmente é em fevereiro.	Carnival is usually in February.
+março	March	noun	m	As aulas voltam no começo de março.	Classes start again at the beginning of March.
+abril	April	noun	m	Meu irmão faz aniversário em abril.	My brother's birthday is in April.
+maio	May	noun	m	Em maio o tempo fica mais fresco.	In May the weather gets cooler.
+junho	June	noun	m	Em junho tem festa junina na escola.	In June there's a festa junina at school.
+julho	July	noun	m	As crianças ficam de férias em julho.	The children are on vacation in July.
+agosto	August	noun	m	Nós viajamos para o Nordeste em agosto.	We traveled to the Northeast in August.
+setembro	September	noun	m	A primavera começa em setembro no Brasil.	Spring starts in September in Brazil.
+outubro	October	noun	m	O curso termina no fim de outubro.	The course ends at the end of October.
+novembro	November	noun	m	Em novembro choveu muito na cidade.	In November it rained a lot in the city.
+dezembro	December	noun	m	Em dezembro as lojas ficam cheias.	In December the stores get crowded.
+a primavera	spring	noun	f	Na primavera o jardim fica cheio de flores.	In spring the garden is full of flowers.
+o verão	summer	noun	m	No verão a gente vai muito à praia.	In summer we go to the beach a lot.
+o outono	autumn, fall	noun	m	O outono em São Paulo é bem agradável.	Autumn in São Paulo is really pleasant.
+o inverno	winter	noun	m	No inverno eu tomo chá todo dia.	In winter I drink tea every day.
+o aniversário	birthday, anniversary	noun	m	Hoje é o aniversário da minha mãe.	Today is my mother's birthday.
+as férias	vacation, holidays	noun	f	Nas férias eu vou visitar meus avós.	On vacation I'm going to visit my grandparents.
+o feriado	public holiday	noun	m	Segunda-feira é feriado, então não tem aula.	Monday is a holiday, so there's no class.
+o calendário	calendar	noun	m	Marquei a data da prova no calendário.	I marked the test date on the calendar.
+a data	date	noun	f	Qual é a data do seu casamento?	What's the date of your wedding?
+o horário	schedule, timetable, opening hours	noun	m	Qual é o horário de funcionamento da loja?	What are the store's opening hours?
+o passado	past	noun	m	Não adianta pensar no passado.	There's no point thinking about the past.
+o futuro	future	noun	m	No futuro eu quero morar perto do mar.	In the future I want to live near the sea.
+o prazo	deadline, time limit	noun	m	O prazo do projeto termina na sexta.	The project deadline is on Friday.
+o começo	beginning, start	noun	m	O começo do filme é um pouco lento.	The beginning of the movie is a bit slow.
+o fim	end	noun	m	No fim do dia eu estou sempre cansado.	At the end of the day I'm always tired.
+o Natal	Christmas	noun	m	No Natal a família toda se reúne.	At Christmas the whole family gets together.
+o Ano-Novo	New Year	noun	m	A gente passou o Ano-Novo em Copacabana.	We spent New Year's in Copacabana.
+o Carnaval	Carnival	noun	m	Muita gente viaja durante o Carnaval.	Lots of people travel during Carnival.
+a rotina	routine	noun	f	Minha rotina começa às seis da manhã.	My routine starts at six in the morning.
+o trabalho	work, job	noun	m	Eu vou para o trabalho de metrô.	I go to work by subway.
+o escritório	office	noun	m	O escritório fica no décimo andar.	The office is on the tenth floor.
+a reunião	meeting	noun	f	A reunião vai começar em dez minutos.	The meeting is going to start in ten minutes.
+a empresa	company, business	noun	f	Ela trabalha numa empresa de tecnologia.	She works at a tech company.
+o emprego	job, employment	noun	m	Meu irmão está procurando emprego.	My brother is looking for a job.
+o salário	salary, wages	noun	m	O salário cai na conta todo dia cinco.	The salary hits the account on the fifth of every month.
+a equipe	team (at work)	noun	f	Nossa equipe é pequena, mas muito boa.	Our team is small but very good.
+o projeto	project	noun	m	Estamos terminando um projeto novo.	We're finishing a new project.
+o contrato	contract	noun	m	Assinei o contrato ontem de manhã.	I signed the contract yesterday morning.
+a entrevista	interview	noun	f	Amanhã eu tenho uma entrevista de emprego.	Tomorrow I have a job interview.
+o currículo	résumé, CV	noun	m	Mandei meu currículo para três empresas.	I sent my résumé to three companies.
+o estágio	internship	noun	m	Ela começou um estágio no banco.	She started an internship at the bank.
+a escola	school	noun	f	As crianças vão para a escola a pé.	The kids walk to school.
+a aula	class, lesson	noun	f	A aula de matemática foi difícil hoje.	Math class was hard today.
+a turma	class (group of students)	noun	f	Minha turma tem vinte e cinco alunos.	My class has twenty-five students.
+a faculdade	college, university	noun	f	Ele estuda direito na faculdade.	He studies law in college.
+a universidade	university	noun	f	A universidade fica longe do centro.	The university is far from downtown.
+o curso	course	noun	m	Estou fazendo um curso de fotografia.	I'm taking a photography course.
+a prova	test, exam, proof	noun	f	Amanhã tem prova de história.	Tomorrow there's a history test.
+a nota	grade, note, bill (money)	noun	f	Tirei uma nota boa em português.	I got a good grade in Portuguese.
+o dever de casa	homework	noun	m	Você já fez o dever de casa?	Have you done your homework yet?
+a pergunta	question	noun	f	Posso fazer uma pergunta?	Can I ask a question?
+a resposta	answer, reply	noun	f	Ninguém sabia a resposta certa.	Nobody knew the right answer.
+o exercício	exercise	noun	m	Façam os exercícios da página dez.	Do the exercises on page ten.
+o caderno	notebook (paper)	noun	m	Esqueci meu caderno em casa.	I forgot my notebook at home.
+o lápis	pencil	noun	m	Você me empresta um lápis?	Can you lend me a pencil?
+a caneta	pen	noun	f	Essa caneta não está escrevendo.	This pen isn't writing.
+a borracha	eraser, rubber	noun	f	A borracha está dentro da mochila.	The eraser is inside the backpack.
+o livro	book	noun	m	Estou lendo um livro muito bom.	I'm reading a really good book.
+o dicionário	dictionary	noun	m	Procure a palavra no dicionário.	Look up the word in the dictionary.
+o quadro	board, picture, painting	noun	m	A professora escreveu a data no quadro.	The teacher wrote the date on the board.
+a sala de aula	classroom	noun	f	A sala de aula fica no segundo andar.	The classroom is on the second floor.
+a biblioteca	library	noun	f	Eu estudo na biblioteca depois da aula.	I study at the library after class.
+o ensino médio	high school	noun	m	Ela terminou o ensino médio no ano passado.	She finished high school last year.
+a matéria	school subject, article, material	noun	f	Qual é a sua matéria favorita?	What's your favorite subject?
+a palavra	word	noun	f	Não conheço essa palavra.	I don't know this word.
+o erro	mistake, error	noun	m	Todo mundo comete erros.	Everybody makes mistakes.
+o hobby	hobby	noun	m	Meu hobby é tirar fotos.	My hobby is taking photos.
+o esporte	sport	noun	m	Qual esporte você pratica?	What sport do you play?
+o futebol	soccer, football	noun	m	Os meninos jogam futebol na rua.	The boys play soccer in the street.
+o vôlei	volleyball	noun	m	No verão a gente joga vôlei na praia.	In summer we play volleyball on the beach.
+o jogo	game, match	noun	m	O jogo começa às quatro da tarde.	The game starts at four in the afternoon.
+o time	team (sports)	noun	m	Qual é o seu time de futebol?	Which soccer team do you support?
+o campeonato	championship, league	noun	m	O nosso time ganhou o campeonato.	Our team won the championship.
+a academia	gym	noun	f	Vou à academia depois do trabalho.	I go to the gym after work.
+a natação	swimming	noun	f	Minha filha faz natação duas vezes por semana.	My daughter has swimming lessons twice a week.
+a corrida	running, race	noun	f	A corrida de domingo foi de dez quilômetros.	Sunday's race was ten kilometers.
+a bola	ball	noun	f	O cachorro está brincando com a bola.	The dog is playing with the ball.
+a música	music, song	noun	f	Eu escuto música no caminho para o trabalho.	I listen to music on the way to work.
+o show	concert, show	noun	m	Comprei ingressos para o show de sábado.	I bought tickets for Saturday's concert.
+o filme	movie, film	noun	m	Esse filme é muito engraçado.	This movie is really funny.
+a série	series, TV show, school grade	noun	f	Estou assistindo uma série nova.	I'm watching a new series.
+a novela	soap opera	noun	f	Minha avó assiste à novela todas as noites.	My grandmother watches the soap opera every night.
+a festa	party	noun	f	Você vai à festa da Ana no sábado?	Are you going to Ana's party on Saturday?
+a dança	dance, dancing	noun	f	Ela faz aula de dança às terças.	She takes a dance class on Tuesdays.
+o violão	acoustic guitar	noun	m	Meu pai toca violão muito bem.	My dad plays the guitar really well.
+a foto	photo, picture	noun	f	Tire uma foto da gente, por favor.	Take a photo of us, please.
+a leitura	reading	noun	f	Eu dedico uma hora por dia à leitura.	I set aside an hour a day for reading.
+o videogame	video game	noun	m	Meu sobrinho joga videogame o dia inteiro.	My nephew plays video games all day.
+o convite	invitation	noun	m	Recebi um convite para o casamento dela.	I got an invitation to her wedding.
+o celular	cell phone, mobile phone	noun	m	Meu celular está sem bateria.	My phone's battery is dead.
+a internet	internet	noun	f	A internet aqui em casa está lenta.	The internet here at home is slow.
+a mensagem	message	noun	f	Eu te mandei uma mensagem agora há pouco.	I sent you a message a little while ago.
+o e-mail	email	noun	m	Respondi todos os e-mails de manhã.	I answered all the emails in the morning.
+a senha	password, PIN	noun	f	Esqueci a senha do wi-fi.	I forgot the wi-fi password.
+o computador	computer	noun	m	O computador do escritório é muito antigo.	The office computer is very old.
+o notebook	laptop	noun	m	Levo o notebook para a faculdade todo dia.	I take my laptop to college every day.
+a tela	screen	noun	f	A tela do meu celular quebrou.	My phone screen broke.
+o aplicativo	app, application	noun	m	Baixei um aplicativo para aprender inglês.	I downloaded an app to learn English.
+o site	website	noun	m	Você pode comprar o ingresso no site.	You can buy the ticket on the website.
+a rede social	social network, social media	noun	f	Ela passa horas nas redes sociais.	She spends hours on social media.
+a ligação	phone call, connection	noun	f	Recebi uma ligação do banco hoje.	I got a call from the bank today.
+o telefone	telephone, phone number	noun	m	Qual é o seu telefone?	What's your phone number?
+o número	number	noun	m	Anote o meu número, por favor.	Write down my number, please.
+o carregador	charger	noun	m	Você tem um carregador de celular aí?	Do you have a phone charger there?
+a bateria	battery, drums	noun	f	A bateria do notebook dura cinco horas.	The laptop battery lasts five hours.
+a impressora	printer	noun	f	A impressora está sem tinta.	The printer is out of ink.
+a câmera	camera	noun	f	A câmera do celular novo é ótima.	The new phone's camera is great.
+a vida	life	noun	f	A vida no interior é mais tranquila.	Life in the countryside is calmer.
+o problema	problem	noun	m	Não tem problema, eu espero.	No problem, I'll wait.
+a ideia	idea	noun	f	Tive uma ideia muito boa.	I had a really good idea.
+a coisa	thing	noun	f	Tenho muitas coisas para fazer hoje.	I have a lot of things to do today.
+o jeito	way, manner, knack	noun	m	Eu gosto do jeito dele de falar.	I like the way he talks.
+a vez	time (occasion), turn	noun	f	Foi a primeira vez que eu vi neve.	It was the first time I saw snow.
+a verdade	truth	noun	f	Ele sempre fala a verdade.	He always tells the truth.
+o motivo	reason, motive	noun	m	Qual foi o motivo da briga?	What was the reason for the fight?
+a razão	reason, right	noun	f	Você tem razão, eu estava errado.	You're right, I was wrong.
+a parte	part, share	noun	f	A melhor parte da viagem foi a comida.	The best part of the trip was the food.
+o tipo	type, kind	noun	m	Que tipo de música você curte?	What kind of music are you into?
+a diferença	difference	noun	f	Qual é a diferença entre essas duas palavras?	What's the difference between these two words?
+a ajuda	help	noun	f	Obrigada pela ajuda com a mudança!	Thanks for the help with the move!
+a sorte	luck	noun	f	Boa sorte na prova amanhã!	Good luck on the test tomorrow!
+a notícia	news (item), piece of news	noun	f	Tenho uma notícia boa para você.	I have some good news for you.
+a informação	information	noun	f	Preciso de mais informações sobre o curso.	I need more information about the course.
+a opinião	opinion	noun	f	Qual é a sua opinião sobre o filme?	What's your opinion of the movie?
+a solução	solution	noun	f	A gente precisa encontrar uma solução rápida.	We need to find a quick solution.
+a regra	rule	noun	f	Você conhece as regras do jogo?	Do you know the rules of the game?
+o assunto	subject, topic, matter	noun	m	Vamos mudar de assunto?	Shall we change the subject?
+a história	story, history	noun	f	Meu avô conta histórias muito engraçadas.	My grandfather tells really funny stories.
+o plano	plan	noun	m	Qual é o plano para amanhã?	What's the plan for tomorrow?
+o resultado	result	noun	m	O resultado do exame saiu hoje.	The test result came out today.
+o fato	fact	noun	m	O fato é que ninguém gostou da ideia.	The fact is that nobody liked the idea.
+o sonho	dream	noun	m	Meu sonho é conhecer o Japão.	My dream is to visit Japan.
+o tempo	time, weather	noun	m	Não tenho tempo para almoçar hoje.	I don't have time to have lunch today.
+a decisão	decision	noun	f	Foi uma decisão difícil, mas certa.	It was a hard decision, but the right one.
+a oportunidade	opportunity, chance	noun	f	Essa é uma grande oportunidade para você.	This is a great opportunity for you.
+a dúvida	doubt, question	noun	f	Alguém tem alguma dúvida?	Does anyone have any questions?
+a atividade	activity	noun	f	A escola oferece atividades depois das aulas.	The school offers after-school activities.
+grande	big, large, great	adj		Eles moram numa casa grande.	They live in a big house.
+pequeno	small, little	adj		Meu apartamento é pequeno, mas confortável.	My apartment is small but comfortable.
+novo	new, young	adj		Comprei um celular novo ontem.	I bought a new phone yesterday.
+velho	old	adj		Esse carro já está muito velho.	This car is already very old.
+bom	good	adj		Esse restaurante é muito bom.	This restaurant is very good.
+ruim	bad	adj		O sinal do celular aqui é ruim.	The phone signal here is bad.
+ótimo	great, excellent	adj		O show de ontem foi ótimo!	Last night's concert was great!
+fácil	easy	adj		A prova de hoje foi fácil.	Today's test was easy.
+difícil	difficult, hard	adj		Aprender alemão é difícil para mim.	Learning German is hard for me.
+simples	simple	adj		A receita é bem simples.	The recipe is really simple.
+complicado	complicated	adj		Esse formulário é muito complicado.	This form is very complicated.
+importante	important	adj		Amanhã tenho uma reunião importante.	Tomorrow I have an important meeting.
+rápido	fast, quick, quickly	adj		O metrô é mais rápido que o ônibus.	The subway is faster than the bus.
+lento	slow	adj		O computador está lento hoje.	The computer is slow today.
+cheio	full, crowded	adj		O ônibus estava cheio de manhã.	The bus was crowded in the morning.
+vazio	empty	adj		A geladeira está vazia de novo.	The fridge is empty again.
+frio	cold	adj		Hoje está frio, leve um casaco.	It's cold today, take a jacket.
+limpo	clean	adj		O quarto está limpo e arrumado.	The room is clean and tidy.
+sujo	dirty	adj		Minha camiseta ficou suja de tinta.	My T-shirt got stained with paint.
+certo	right, correct, sure, okay	adj		Sua resposta está certa.	Your answer is right.
+errado	wrong	adj		Desculpe, liguei para o número errado.	Sorry, I called the wrong number.
+possível	possible	adj		É possível mudar o horário da aula?	Is it possible to change the class time?
+impossível	impossible	adj		É impossível estacionar aqui no centro.	It's impossible to park here downtown.
+caro	expensive, dear	adj		Esse tênis é caro demais.	These sneakers are too expensive.
+longo	long	adj		Foi um dia longo no trabalho.	It was a long day at work.
+curto	short	adj		O intervalo é curto, só quinze minutos.	The break is short, only fifteen minutes.
+pesado	heavy	adj		Essa caixa está muito pesada.	This box is very heavy.
+leve	light (in weight)	adj		Prefiro uma mala leve para viajar.	I prefer a light suitcase for traveling.
+interessante	interesting	adj		Li um artigo muito interessante sobre o Brasil.	I read a very interesting article about Brazil.
+ocupado	busy, occupied, taken	adj		Hoje eu estou muito ocupado.	I'm very busy today.
+livre	free, available	adj		Você está livre no sábado à tarde?	Are you free on Saturday afternoon?
+aberto	open	adj		A farmácia fica aberta até as dez.	The pharmacy is open until ten.
+fechado	closed	adj		O banco está fechado aos domingos.	The bank is closed on Sundays.
+próximo	next, near	adj		Vamos descer na próxima estação.	We're getting off at the next station.
+último	last, latest	adj		Essa é a última pergunta da prova.	This is the last question on the test.
+igual	same, equal	adj		Meu celular é igual ao seu.	My phone is the same as yours.
+diferente	different	adj		Cada aluno tem um ritmo diferente.	Each student has a different pace.
+normal	normal, usual	adj		É normal ficar nervoso antes da prova.	It's normal to get nervous before a test.
+especial	special	adj		Hoje é um dia especial para nós.	Today is a special day for us.
+necessário	necessary	adj		Não é necessário levar documento.	It isn't necessary to bring ID.
+útil	useful	adj		Esse aplicativo é muito útil.	This app is very useful.
+comum	common, ordinary	adj		Esse nome é muito comum no Brasil.	That name is very common in Brazil.
+seguro	safe, secure, sure	adj		Esse bairro é seguro à noite?	Is this neighborhood safe at night?
+perigoso	dangerous	adj		Dirigir na chuva é perigoso.	Driving in the rain is dangerous.
+grátis	free (of charge)	adj		A entrada do museu é grátis às terças.	Admission to the museum is free on Tuesdays.
+pronto	ready	adj		O jantar já está pronto.	Dinner is ready.
+atrasado	late, delayed	adj		Estou atrasado para a reunião!	I'm late for the meeting!
+público	public	adj		Ele estuda numa escola pública.	He goes to a public school.
+particular	private, particular	adj		Meus filhos estudam em escola particular.	My kids go to a private school.
+principal	main	adj		A entrada principal fica na outra rua.	The main entrance is on the other street.

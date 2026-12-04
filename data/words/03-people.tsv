@@ -1,0 +1,289 @@
+pt	en	pos	gender	sentence_pt	sentence_en
+a família	family	noun	f	Minha família mora em Belo Horizonte.	My family lives in Belo Horizonte.
+o pai	father, dad	noun	m	Meu pai trabalha num banco.	My father works at a bank.
+a mãe	mother, mom	noun	f	A mãe da Ana é muito simpática.	Ana's mother is very nice.
+os pais	parents	noun	m	Os meus pais vão viajar amanhã.	My parents are going to travel tomorrow.
+o filho	son, child	noun	m	O filho deles tem cinco anos.	Their son is five years old.
+a filha	daughter	noun	f	Minha filha está estudando medicina.	My daughter is studying medicine.
+os filhos	children (sons and daughters), kids	noun	m	Quantos filhos vocês têm?	How many children do you have?
+o irmão	brother	noun	m	Meu irmão mais velho mora em Curitiba.	My older brother lives in Curitiba.
+a irmã	sister	noun	f	A irmã do Pedro canta muito bem.	Pedro's sister sings really well.
+o avô	grandfather, grandpa	noun	m	Meu avô tem oitenta anos.	My grandfather is eighty years old.
+a avó	grandmother, grandma	noun	f	A minha avó fazia bolo todo domingo.	My grandmother used to make cake every Sunday.
+os avós	grandparents	noun	m	No Natal, a gente visitou os avós.	At Christmas, we visited our grandparents.
+o neto	grandson, grandchild	noun	m	O neto da dona Maria nasceu ontem.	Dona Maria's grandson was born yesterday.
+a neta	granddaughter	noun	f	Ele levou a neta ao parque.	He took his granddaughter to the park.
+o tio	uncle	noun	m	Meu tio tem uma padaria no centro.	My uncle has a bakery downtown.
+a tia	aunt	noun	f	A tia Lúcia vai chegar no sábado.	Aunt Lúcia is going to arrive on Saturday.
+o primo	cousin (m)	noun	m	Meu primo joga futebol comigo.	My cousin plays soccer with me.
+a prima	cousin (f)	noun	f	Minha prima mora no Canadá.	My cousin lives in Canada.
+o sobrinho	nephew	noun	m	Comprei um presente para o meu sobrinho.	I bought a present for my nephew.
+a sobrinha	niece	noun	f	Sua sobrinha está muito alta!	Your niece is really tall!
+o marido	husband	noun	m	O marido dela é engenheiro.	Her husband is an engineer.
+a esposa	wife	noun	f	Ele foi ao cinema com a esposa.	He went to the movies with his wife.
+a mulher	woman, wife	noun	f	Aquela mulher é minha professora.	That woman is my teacher.
+o homem	man	noun	m	Um homem me perguntou o caminho.	A man asked me for directions.
+o sogro	father-in-law	noun	m	Meu sogro adora churrasco.	My father-in-law loves barbecue.
+a sogra	mother-in-law	noun	f	A sogra dele mora com eles.	His mother-in-law lives with them.
+o cunhado	brother-in-law	noun	m	Meu cunhado me ajudou com a mudança.	My brother-in-law helped me with the move.
+a cunhada	sister-in-law	noun	f	A gente almoçou com a minha cunhada.	We had lunch with my sister-in-law.
+o namorado	boyfriend	noun	m	O namorado da Júlia é paulista.	Júlia's boyfriend is from São Paulo.
+a namorada	girlfriend	noun	f	Ele está esperando a namorada.	He's waiting for his girlfriend.
+o noivo	fiancé, groom	noun	m	O noivo chegou atrasado na igreja.	The groom arrived late at the church.
+a noiva	fiancée, bride	noun	f	A noiva estava linda!	The bride looked beautiful!
+o casal	couple	noun	m	O casal do lado é muito simpático.	The couple next door is very nice.
+o parente	relative	noun	m	Muitos parentes vieram para a festa.	Many relatives came to the party.
+o bebê	baby	noun	m	O bebê está dormindo agora.	The baby is sleeping now.
+a criança	child, kid	noun	f	As crianças estão brincando no quintal.	The kids are playing in the backyard.
+o menino	boy	noun	m	O menino perdeu o celular na escola.	The boy lost his phone at school.
+a menina	girl	noun	f	A menina tem olhos verdes.	The girl has green eyes.
+o rapaz	young man, guy	noun	m	Um rapaz muito educado me ajudou.	A very polite young man helped me.
+a moça	young woman, miss	noun	f	A moça da recepção é muito gentil.	The young woman at the front desk is very kind.
+o jovem	young person, youth	noun	m	Os jovens gostam de música alta.	Young people like loud music.
+o adulto	adult	noun	m	O ingresso de adulto custa trinta reais.	The adult ticket costs thirty reais.
+o adolescente	teenager (f: a adolescente)	noun	m	Meu filho é adolescente e dorme muito.	My son is a teenager and sleeps a lot.
+o idoso	elderly person, senior (f: a idosa)	noun	m	Aqui os idosos não pagam ônibus.	Here seniors don't pay for the bus.
+a pessoa	person	noun	f	Cada pessoa pode levar uma mala.	Each person can bring one suitcase.
+o amigo	friend (m)	noun	m	Vou sair com meus amigos hoje.	I'm going out with my friends today.
+a amiga	friend (f)	noun	f	Minha melhor amiga se chama Carla.	My best friend's name is Carla.
+o colega	colleague, classmate (f: a colega)	noun	m	Meus colegas de trabalho são legais.	My coworkers are nice.
+o vizinho	neighbor (f: a vizinha)	noun	m	O vizinho tem um cachorro barulhento.	The neighbor has a noisy dog.
+o nome	name, first name	noun	m	Qual é o seu nome?	What's your name?
+o sobrenome	surname, last name	noun	m	Meu sobrenome é Oliveira.	My last name is Oliveira.
+a idade	age	noun	f	Qual é a idade do seu filho?	How old is your son?
+o casamento	wedding, marriage	noun	m	O casamento vai ser na praia.	The wedding is going to be on the beach.
+a infância	childhood	noun	f	Na infância, eu morava no interior.	As a child, I lived in the countryside.
+solteiro	single (not married)	adj		Meu irmão ainda está solteiro.	My brother is still single.
+casado	married	adj		Eles são casados há dez anos.	They've been married for ten years.
+divorciado	divorced	adj		A minha tia é divorciada.	My aunt is divorced.
+viúvo	widowed	adj		Meu avô ficou viúvo muito cedo.	My grandfather was widowed very early.
+aposentado	retired	adj		Meu pai está aposentado desde 2020.	My father has been retired since 2020.
+desempregado	unemployed	adj		Ele ficou desempregado no ano passado.	He lost his job last year.
+a profissão	profession, occupation	noun	f	Qual é a sua profissão?	What's your profession?
+o professor	teacher, professor (f: a professora)	noun	m	O professor explicou a lição de novo.	The teacher explained the lesson again.
+o médico	doctor (f: a médica)	noun	m	O médico me receitou um remédio.	The doctor prescribed me some medicine.
+o enfermeiro	nurse (f: a enfermeira)	noun	m	A enfermeira mediu a minha pressão.	The nurse took my blood pressure.
+o dentista	dentist (f: a dentista)	noun	m	Vou ao dentista na quinta-feira.	I'm going to the dentist on Thursday.
+o advogado	lawyer (f: a advogada)	noun	m	Ela trabalha como advogada em Brasília.	She works as a lawyer in Brasília.
+o engenheiro	engineer (f: a engenheira)	noun	m	Meu primo é engenheiro civil.	My cousin is a civil engineer.
+o motorista	driver (f: a motorista)	noun	m	O motorista do ônibus foi muito educado.	The bus driver was very polite.
+o garçom	waiter (f: a garçonete)	noun	m	O garçom trouxe a conta.	The waiter brought the check.
+o cozinheiro	cook (f: a cozinheira)	noun	m	O cozinheiro do restaurante é baiano.	The restaurant's cook is from Bahia.
+o vendedor	salesperson, seller (f: a vendedora)	noun	m	A vendedora me mostrou outro tamanho.	The saleswoman showed me another size.
+o policial	police officer (f: a policial)	noun	m	O policial ajudou o turista perdido.	The police officer helped the lost tourist.
+o bombeiro	firefighter (f: a bombeira)	noun	m	Os bombeiros chegaram muito rápido.	The firefighters arrived very quickly.
+o carteiro	mail carrier, postman (f: a carteira)	noun	m	O carteiro deixou uma carta para você.	The mail carrier left a letter for you.
+o pedreiro	bricklayer, construction worker	noun	m	O pedreiro está consertando o muro.	The bricklayer is fixing the wall.
+o eletricista	electrician (f: a eletricista)	noun	m	Chamei um eletricista para trocar a tomada.	I called an electrician to replace the outlet.
+o encanador	plumber (f: a encanadora)	noun	m	O encanador vem amanhã de manhã.	The plumber is coming tomorrow morning.
+o cabeleireiro	hairdresser (f: a cabeleireira)	noun	m	Minha cabeleireira cortou meu cabelo bem curto.	My hairdresser cut my hair really short.
+o arquiteto	architect (f: a arquiteta)	noun	m	O arquiteto fez o projeto da casa.	The architect designed the house.
+o jornalista	journalist (f: a jornalista)	noun	m	A jornalista entrevistou o prefeito.	The journalist interviewed the mayor.
+o estudante	student (f: a estudante)	noun	m	Os estudantes almoçam no refeitório.	The students have lunch in the cafeteria.
+o aluno	student, pupil (f: a aluna)	noun	m	A turma tem vinte alunos.	The class has twenty students.
+o secretário	secretary (f: a secretária)	noun	m	A secretária marcou a reunião para segunda.	The secretary scheduled the meeting for Monday.
+o recepcionista	receptionist (f: a recepcionista)	noun	m	O recepcionista do hotel falava inglês.	The hotel receptionist spoke English.
+o empresário	businessman, entrepreneur (f: a empresária)	noun	m	O empresário abriu uma loja nova.	The businessman opened a new store.
+o funcionário	employee, staff member (f: a funcionária)	noun	m	A empresa tem cinquenta funcionários.	The company has fifty employees.
+o chefe	boss (f: a chefe)	noun	m	Minha chefe está de férias.	My boss is on vacation.
+o gerente	manager (f: a gerente)	noun	m	Quero falar com o gerente, por favor.	I want to speak to the manager, please.
+o programador	programmer, developer (f: a programadora)	noun	m	Ele trabalha em casa como programador.	He works from home as a programmer.
+o padeiro	baker (f: a padeira)	noun	m	O padeiro acorda às quatro da manhã.	The baker wakes up at four in the morning.
+o agricultor	farmer (f: a agricultora)	noun	m	O agricultor planta milho e feijão.	The farmer grows corn and beans.
+o músico	musician (f: a musicista)	noun	m	O músico tocou violão a noite toda.	The musician played guitar all night.
+o ator	actor (f: a atriz)	noun	m	Esse ator é famoso no Brasil.	This actor is famous in Brazil.
+o cantor	singer (f: a cantora)	noun	m	A cantora fez um show incrível ontem.	The singer gave an amazing show yesterday.
+o artista	artist (f: a artista)	noun	m	O artista pintou um quadro da praia.	The artist painted a picture of the beach.
+o farmacêutico	pharmacist (f: a farmacêutica)	noun	m	O farmacêutico explicou como tomar o remédio.	The pharmacist explained how to take the medicine.
+o veterinário	veterinarian, vet (f: a veterinária)	noun	m	Levei o gato ao veterinário.	I took the cat to the vet.
+o piloto	pilot, racing driver (f: a piloto)	noun	m	O piloto falou com os passageiros.	The pilot spoke to the passengers.
+o taxista	taxi driver (f: a taxista)	noun	m	O taxista conhecia um caminho mais curto.	The taxi driver knew a shorter way.
+o mecânico	mechanic (f: a mecânica)	noun	m	O mecânico está olhando o carro.	The mechanic is looking at the car.
+o contador	accountant (f: a contadora)	noun	m	Meu contador faz o meu imposto de renda.	My accountant does my income tax.
+o psicólogo	psychologist (f: a psicóloga)	noun	m	Ela vai ao psicólogo toda semana.	She goes to the psychologist every week.
+o faxineiro	cleaner (f: a faxineira)	noun	m	A faxineira vem às terças.	The cleaner comes on Tuesdays.
+o porteiro	doorman (of a building) (f: a porteira)	noun	m	O porteiro recebeu a minha encomenda.	The doorman received my package.
+a nacionalidade	nationality	noun	f	Qual é a sua nacionalidade?	What's your nationality?
+o estrangeiro	foreigner (f: a estrangeira)	noun	m	Muitos estrangeiros visitam o Rio no Carnaval.	Many foreigners visit Rio during Carnival.
+a língua	tongue, language	noun	f	O português é uma língua bonita.	Portuguese is a beautiful language.
+o idioma	language	noun	m	Você fala quantos idiomas?	How many languages do you speak?
+o português	Portuguese (language)	noun	m	Eu estudo português há seis meses.	I've been studying Portuguese for six months.
+brasileiro	Brazilian	adj		A comida brasileira é muito variada.	Brazilian food is very varied.
+português	Portuguese (from Portugal)	adj		O pastel de nata é um doce português.	The pastel de nata is a Portuguese pastry.
+americano	American	adj		Ela é americana, mas mora em Recife.	She's American, but she lives in Recife.
+inglês	English, British (language: o inglês)	adj		Meu chefe é inglês, de Londres.	My boss is English, from London.
+espanhol	Spanish (language: o espanhol)	adj		A minha vizinha é espanhola.	My neighbor is Spanish.
+francês	French (language: o francês)	adj		Comprei um queijo francês no mercado.	I bought a French cheese at the market.
+alemão	German (language: o alemão)	adj		O carro do meu pai é alemão.	My dad's car is German.
+italiano	Italian (language: o italiano)	adj		A gente jantou num restaurante italiano.	We had dinner at an Italian restaurant.
+japonês	Japanese (language: o japonês)	adj		A comida japonesa é muito popular em São Paulo.	Japanese food is very popular in São Paulo.
+chinês	Chinese (language: o chinês)	adj		Ela comprou um celular chinês barato.	She bought a cheap Chinese phone.
+argentino	Argentinian	adj		Meus amigos argentinos chegam amanhã.	My Argentinian friends arrive tomorrow.
+canadense	Canadian	adj		O namorado dela é canadense.	Her boyfriend is Canadian.
+mexicano	Mexican	adj		A gente adora comida mexicana.	We love Mexican food.
+europeu	European (f: europeia)	adj		Muitos turistas europeus vêm ao Nordeste.	Many European tourists come to the Northeast.
+o corpo	body	noun	m	Nadar é bom para o corpo todo.	Swimming is good for your whole body.
+a cabeça	head	noun	f	Bati a cabeça na porta do armário.	I hit my head on the cupboard door.
+o cabelo	hair	noun	m	Preciso cortar o cabelo esta semana.	I need to get a haircut this week.
+o rosto	face	noun	m	Lave o rosto com água fria.	Wash your face with cold water.
+o olho	eye	noun	m	O bebê tem olhos azuis.	The baby has blue eyes.
+a orelha	ear (outer)	noun	f	Ela tem três brincos em cada orelha.	She has three earrings in each ear.
+o ouvido	ear (inner), hearing	noun	m	Estou com dor de ouvido desde ontem.	I've had an earache since yesterday.
+o nariz	nose	noun	m	Meu nariz está escorrendo.	My nose is running.
+a boca	mouth	noun	f	Não fale com a boca cheia!	Don't talk with your mouth full!
+o dente	tooth	noun	m	Escove os dentes depois do almoço.	Brush your teeth after lunch.
+o lábio	lip	noun	m	Meus lábios ficam secos no inverno.	My lips get dry in winter.
+o pescoço	neck	noun	m	Acordei com dor no pescoço.	I woke up with a stiff neck.
+a garganta	throat	noun	f	Estou com dor de garganta.	I have a sore throat.
+o ombro	shoulder	noun	m	Ele machucou o ombro no futebol.	He hurt his shoulder playing soccer.
+o braço	arm	noun	m	Quebrei o braço quando era criança.	I broke my arm when I was a kid.
+a mão	hand	noun	f	Lave as mãos antes de comer.	Wash your hands before eating.
+o dedo	finger, toe	noun	m	Cortei o dedo com a faca.	I cut my finger with the knife.
+a unha	nail (fingernail, toenail)	noun	f	Ela pintou as unhas de vermelho.	She painted her nails red.
+o peito	chest, breast	noun	m	O paciente está sentindo dor no peito.	The patient is feeling chest pain.
+a barriga	belly, tummy	noun	f	Comi demais e estou com dor de barriga.	I ate too much and I have a stomachache.
+as costas	back (of the body)	noun	f	Meu pai sempre reclama das costas.	My dad always complains about his back.
+a perna	leg	noun	f	Minhas pernas estão doendo depois da corrida.	My legs are hurting after the run.
+o joelho	knee	noun	m	Ela caiu e machucou o joelho.	She fell and hurt her knee.
+o pé	foot	noun	m	Hoje fui a pé para o trabalho.	Today I walked to work.
+o coração	heart	noun	m	O coração dele está batendo muito rápido.	His heart is beating very fast.
+o estômago	stomach	noun	m	Estou com o estômago ruim hoje.	My stomach is upset today.
+o sangue	blood	noun	m	A enfermeira tirou sangue do meu braço.	The nurse took blood from my arm.
+a pele	skin	noun	f	Use protetor solar para proteger a pele.	Use sunscreen to protect your skin.
+o osso	bone	noun	m	O cachorro está roendo um osso.	The dog is chewing on a bone.
+a testa	forehead	noun	f	A mãe colocou a mão na testa dele.	The mother put her hand on his forehead.
+o tornozelo	ankle	noun	m	Torci o tornozelo na escada.	I twisted my ankle on the stairs.
+o cotovelo	elbow	noun	m	Bati o cotovelo na mesa.	I hit my elbow on the table.
+a barba	beard	noun	f	Meu avô tem uma barba branca.	My grandfather has a white beard.
+o bigode	mustache	noun	m	Ele raspou o bigode ontem.	He shaved off his mustache yesterday.
+a saúde	health	noun	f	Fumar faz mal à saúde.	Smoking is bad for your health.
+a doença	illness, disease	noun	f	A gripe é uma doença comum no inverno.	The flu is a common illness in winter.
+doente	sick, ill	adj		Não fui trabalhar porque estava doente.	I didn't go to work because I was sick.
+saudável	healthy	adj		Ela tem uma alimentação muito saudável.	She has a very healthy diet.
+a dor	pain, ache	noun	f	Sinto uma dor forte nas costas.	I feel a sharp pain in my back.
+a dor de cabeça	headache	noun	f	Tomei um remédio para dor de cabeça.	I took some medicine for a headache.
+a febre	fever	noun	f	A criança está com febre alta.	The child has a high fever.
+a gripe	flu	noun	f	Peguei uma gripe forte na semana passada.	I caught a bad flu last week.
+o resfriado	cold (illness)	noun	m	Esse resfriado não passa!	This cold won't go away!
+gripado	down with the flu, with a cold	adj		Fiquei em casa porque estou gripado.	I stayed home because I have the flu.
+a tosse	cough	noun	f	Esse xarope é bom para tosse.	This syrup is good for a cough.
+a alergia	allergy	noun	f	Tenho alergia a camarão.	I'm allergic to shrimp.
+a infecção	infection	noun	f	O médico disse que é uma infecção.	The doctor said it's an infection.
+o enjoo	nausea, motion sickness	noun	m	Sinto enjoo quando viajo de barco.	I get seasick when I travel by boat.
+a diarreia	diarrhea	noun	f	Ele comeu algo estragado e teve diarreia.	He ate something spoiled and had diarrhea.
+tonto	dizzy	adj		Levantei rápido e fiquei tonto.	I got up too fast and felt dizzy.
+o machucado	injury, wound, bruise	noun	m	Coloque um curativo nesse machucado.	Put a bandage on that wound.
+o corte	cut	noun	m	O corte no meu dedo já melhorou.	The cut on my finger is better now.
+o pronto-socorro	emergency room, ER	noun	m	Fomos ao pronto-socorro de madrugada.	We went to the ER in the middle of the night.
+a clínica	clinic	noun	f	A clínica abre às oito horas.	The clinic opens at eight o'clock.
+o remédio	medicine, medication	noun	m	Tome o remédio de oito em oito horas.	Take the medicine every eight hours.
+o comprimido	pill, tablet	noun	m	Tomei dois comprimidos para a dor.	I took two pills for the pain.
+a consulta	(doctor's) appointment, consultation	noun	f	Marquei uma consulta com o dermatologista.	I made an appointment with the dermatologist.
+o exame	exam, (medical) test	noun	m	Preciso fazer um exame de sangue.	I need to have a blood test.
+o plano de saúde	health insurance (plan)	noun	m	Meu plano de saúde cobre dentista.	My health plan covers the dentist.
+a vacina	vaccine, shot	noun	f	As crianças tomaram vacina ontem.	The kids got vaccinated yesterday.
+a injeção	injection, shot	noun	f	A enfermeira me deu uma injeção.	The nurse gave me an injection.
+o xarope	(cough) syrup	noun	m	Tome uma colher de xarope antes de dormir.	Take a spoonful of syrup before bed.
+o curativo	bandage, dressing, Band-Aid	noun	m	A enfermeira trocou o curativo.	The nurse changed the bandage.
+o termômetro	thermometer	noun	m	Usei o termômetro e estou com febre.	I used the thermometer and I have a fever.
+o paciente	patient (f: a paciente)	noun	m	O paciente está esperando o médico.	The patient is waiting for the doctor.
+a ambulância	ambulance	noun	f	A ambulância chegou em dez minutos.	The ambulance arrived in ten minutes.
+a emergência	emergency	noun	f	Em caso de emergência, ligue 192.	In an emergency, call 192.
+a pressão	(blood) pressure, pressure	noun	f	Minha pressão está um pouco alta.	My blood pressure is a little high.
+o sintoma	symptom	noun	m	Quais são os seus sintomas?	What are your symptoms?
+grávida	pregnant	adj		Minha irmã está grávida de gêmeos.	My sister is pregnant with twins.
+feliz	happy	adj		Estou muito feliz com a notícia.	I'm very happy about the news.
+triste	sad	adj		Ela ficou triste com o fim do filme.	She was sad about the end of the movie.
+cansado	tired	adj		Cheguei em casa muito cansado.	I got home very tired.
+com fome	hungry	phrase		Estou com muita fome, vamos comer?	I'm really hungry, shall we eat?
+com sede	thirsty	phrase		Depois do jogo, fiquei com sede.	After the game, I got thirsty.
+com sono	sleepy	phrase		As crianças já estão com sono.	The kids are already sleepy.
+com frio	cold (feeling cold)	phrase		Você está com frio? Pegue meu casaco.	Are you cold? Take my coat.
+com calor	hot (feeling hot)	phrase		Estou com calor, vou tomar um banho.	I'm hot, I'm going to take a shower.
+com medo	afraid, scared	phrase		Meu filho fica com medo do escuro.	My son gets scared of the dark.
+com pressa	in a hurry	phrase		Desculpe, estou com pressa agora.	Sorry, I'm in a hurry right now.
+com raiva	angry	phrase		Ele ficou com raiva do irmão.	He got angry at his brother.
+com vergonha	embarrassed, shy, ashamed	phrase		Ela ficou com vergonha de cantar.	She was too embarrassed to sing.
+com saudade	missing (someone or something)	phrase		Estou com saudade da minha mãe.	I miss my mom.
+a saudade	longing, missing someone or something	noun	f	Senti muita saudade de você!	I missed you so much!
+o medo	fear	noun	m	Tenho medo de altura.	I'm afraid of heights.
+a raiva	anger, rabies	noun	f	Ela não consegue esconder a raiva.	She can't hide her anger.
+a alegria	joy, happiness	noun	f	As crianças gritaram de alegria.	The kids shouted with joy.
+a tristeza	sadness	noun	f	Senti uma tristeza no fim das férias.	I felt sad at the end of the vacation.
+o amor	love	noun	m	O amor dos meus avós durou sessenta anos.	My grandparents' love lasted sixty years.
+o sentimento	feeling	noun	m	É difícil falar dos meus sentimentos.	It's hard to talk about my feelings.
+o humor	mood, humor	noun	m	Hoje o chefe está de bom humor.	The boss is in a good mood today.
+preocupado	worried	adj		Minha mãe fica preocupada quando eu viajo.	My mom gets worried when I travel.
+nervoso	nervous, upset	adj		Fiquei nervoso antes da entrevista.	I got nervous before the interview.
+calmo	calm	adj		Meu pai é uma pessoa calma.	My dad is a calm person.
+tranquilo	calm, relaxed, quiet	adj		Fique tranquilo, vai dar tudo certo.	Don't worry, everything will be fine.
+animado	excited, lively, upbeat	adj		Estou animado com a viagem!	I'm excited about the trip!
+chateado	upset, annoyed	adj		Ela ficou chateada com o atraso.	She was upset about the delay.
+bravo	angry, mad, fierce	adj		A professora ficou brava com a turma.	The teacher got mad at the class.
+irritado	irritated, annoyed	adj		O trânsito me deixa irritado.	Traffic makes me irritated.
+ansioso	anxious, eager	adj		Estou ansioso para conhecer o Rio.	I'm eager to see Rio.
+contente	glad, pleased	adj		O avô ficou contente com a visita.	Grandpa was pleased with the visit.
+alegre	cheerful, happy, lively	adj		Minha avó é uma senhora muito alegre.	My grandmother is a very cheerful lady.
+entediado	bored	adj		As crianças ficaram entediadas na viagem.	The kids got bored on the trip.
+surpreso	surprised	adj		Fiquei surpreso com o presente.	I was surprised by the present.
+assustado	scared, frightened	adj		O cachorro ficou assustado com os fogos.	The dog got scared by the fireworks.
+apaixonado	in love, passionate	adj		Ele está apaixonado pela vizinha.	He's in love with the neighbor.
+envergonhado	embarrassed, ashamed	adj		O menino ficou envergonhado na frente da turma.	The boy got embarrassed in front of the class.
+orgulhoso	proud	adj		Os pais estão orgulhosos da filha.	The parents are proud of their daughter.
+sozinho	alone, by oneself	adj		Minha avó mora sozinha.	My grandmother lives alone.
+satisfeito	satisfied, full (after eating)	adj		Obrigado, já estou satisfeito.	Thanks, I'm already full.
+decepcionado	disappointed	adj		O time perdeu e a torcida ficou decepcionada.	The team lost and the fans were disappointed.
+estressado	stressed	adj		Ando muito estressado com o trabalho.	I've been very stressed with work.
+confuso	confused	adj		Fiquei confuso com a explicação.	I was confused by the explanation.
+alto	tall, high, loud	adj		Meu irmão é mais alto do que eu.	My brother is taller than me.
+baixo	short, low	adj		Ela é baixa, como a mãe.	She's short, like her mother.
+magro	thin, slim	adj		Ele ficou mais magro depois da dieta.	He got thinner after the diet.
+gordo	fat (can sound rude about people)	adj		Nosso gato está gordo demais.	Our cat is way too fat.
+bonito	good-looking, pretty, beautiful	adj		Seu namorado é muito bonito.	Your boyfriend is very good-looking.
+feio	ugly	adj		Esse casaco é feio, mas é quente.	This coat is ugly, but it's warm.
+lindo	beautiful, gorgeous, lovely	adj		Sua filha tem um sorriso lindo.	Your daughter has a beautiful smile.
+loiro	blond, fair-haired	adj		A menina loira é minha sobrinha.	The blond girl is my niece.
+moreno	dark-haired, tanned, brown-skinned	adj		O rapaz moreno é o noivo.	The dark-haired young man is the groom.
+ruivo	red-haired	adj		Ninguém na minha família é ruivo.	Nobody in my family has red hair.
+careca	bald	adj		Meu tio ficou careca cedo.	My uncle went bald early.
+forte	strong	adj		Ele é forte porque faz academia.	He's strong because he works out at the gym.
+fraco	weak	adj		Ainda estou fraco por causa da gripe.	I'm still weak because of the flu.
+jovem	young	adj		Sua mãe parece muito jovem.	Your mom looks very young.
+liso	straight (hair), smooth	adj		Ela tem cabelo liso e comprido.	She has long straight hair.
+cacheado	curly (hair)	adj		Meu filho tem cabelo cacheado.	My son has curly hair.
+crespo	tightly curled, afro-textured (hair)	adj		O cabelo crespo dela é lindo.	Her afro-textured hair is beautiful.
+elegante	elegant, well-dressed	adj		Você está muito elegante hoje!	You look very elegant today!
+a personalidade	personality	noun	f	Ela tem uma personalidade muito forte.	She has a very strong personality.
+simpático	nice, friendly	adj		Os brasileiros são muito simpáticos.	Brazilians are very friendly.
+antipático	unfriendly, unpleasant	adj		O vendedor foi antipático comigo.	The salesman was unfriendly to me.
+legal	nice, cool, legal	adj		Seu amigo é muito legal!	Your friend is really cool!
+gentil	kind	adj		Obrigado, você é muito gentil.	Thank you, you're very kind.
+educado	polite, well-mannered	adj		Seus filhos são muito educados.	Your children are very polite.
+mal-educado	rude, impolite	adj		Não seja mal-educado com a sua avó.	Don't be rude to your grandmother.
+engraçado	funny	adj		Meu tio conta piadas muito engraçadas.	My uncle tells very funny jokes.
+inteligente	intelligent, smart	adj		A aluna nova é muito inteligente.	The new student is very smart.
+esperto	clever, smart, sharp	adj		Esse cachorro é esperto demais!	This dog is so clever!
+trabalhador	hardworking	adj		Ela é uma mulher muito trabalhadora.	She's a very hardworking woman.
+preguiçoso	lazy	adj		No domingo, fico preguiçoso o dia todo.	On Sundays, I'm lazy all day.
+tímido	shy	adj		Quando era criança, eu era muito tímido.	When I was a kid, I was very shy.
+extrovertido	outgoing, extroverted	adj		Minha irmã é extrovertida e fala com todo mundo.	My sister is outgoing and talks to everyone.
+sério	serious	adj		O novo diretor parece muito sério.	The new principal seems very serious.
+divertido	fun, amusing	adj		A festa de ontem foi divertida.	Yesterday's party was fun.
+chato	boring, annoying	adj		O filme foi muito chato.	The movie was really boring.
+generoso	generous	adj		Meu avô sempre foi muito generoso.	My grandfather was always very generous.
+honesto	honest	adj		Ele devolveu a carteira, é um homem honesto.	He returned the wallet, he's an honest man.
+paciente	patient	adj		A professora é muito paciente com as crianças.	The teacher is very patient with the children.
+teimoso	stubborn	adj		Meu pai é teimoso e não vai ao médico.	My dad is stubborn and won't go to the doctor.
+curioso	curious	adj		As crianças são curiosas por natureza.	Children are curious by nature.
+sincero	sincere, honest, frank	adj		Seja sincero: você gostou do bolo?	Be honest: did you like the cake?
+mentiroso	lying, dishonest; liar	adj		Não acredito nele, ele é muito mentiroso.	I don't believe him, he lies a lot.
+carinhoso	affectionate, loving	adj		Nossa cachorra é muito carinhosa.	Our dog is very affectionate.
+organizado	organized, tidy	adj		Meu colega de quarto é muito organizado.	My roommate is very organized.
+bagunceiro	messy (person)	adj		Meu filho é bagunceiro e nunca arruma o quarto.	My son is messy and never tidies his room.
+responsável	responsible	adj		A Laura é responsável e sempre chega cedo.	Laura is responsible and always arrives early.
+criativo	creative	adj		O arquiteto teve uma ideia muito criativa.	The architect had a very creative idea.
+corajoso	brave, courageous	adj		O bombeiro foi muito corajoso.	The firefighter was very brave.
+egoísta	selfish	adj		Não seja egoísta, divida o chocolate.	Don't be selfish, share the chocolate.
+calado	quiet (person)	adj		Ele é calado, mas muito simpático.	He's quiet, but very friendly.
+otimista	optimistic	adj		Apesar de tudo, ela continua otimista.	Despite everything, she stays optimistic.
+bobo	silly, foolish	adj		Não chore por uma coisa tão boba.	Don't cry over something so silly.

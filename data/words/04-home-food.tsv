@@ -1,0 +1,234 @@
+pt	en	pos	gender	sentence_pt	sentence_en
+a casa	house, home	noun	f	Minha casa fica perto da padaria.	My house is near the bakery.
+o apartamento	apartment	noun	m	Eles moram num apartamento pequeno.	They live in a small apartment.
+o quarto	bedroom, room	noun	m	O quarto das crianças é azul.	The children's bedroom is blue.
+a sala	living room, room	noun	f	A gente assiste TV na sala.	We watch TV in the living room.
+a cozinha	kitchen	noun	f	Meu pai está cozinhando na cozinha.	My dad is cooking in the kitchen.
+o banheiro	bathroom, restroom	noun	m	Onde fica o banheiro, por favor?	Where is the bathroom, please?
+a varanda	balcony, porch	noun	f	Tomamos café na varanda ontem.	We had coffee on the balcony yesterday.
+o quintal	backyard, yard	noun	m	O cachorro está brincando no quintal.	The dog is playing in the backyard.
+a garagem	garage	noun	f	O carro dela está na garagem.	Her car is in the garage.
+o jardim	garden	noun	m	Minha avó tinha um jardim lindo.	My grandmother had a beautiful garden.
+a escada	stairs, staircase, ladder	noun	f	Cuidado, a escada está molhada.	Careful, the stairs are wet.
+o andar	floor, story	noun	m	Eu moro no terceiro andar.	I live on the third floor.
+a porta	door	noun	f	Feche a porta, por favor.	Close the door, please.
+a janela	window	noun	f	Você pode abrir a janela?	Can you open the window?
+a parede	wall	noun	f	Vamos pintar a parede de branco.	We're going to paint the wall white.
+o chão	floor, ground	noun	m	O celular caiu no chão.	The phone fell on the floor.
+a chave	key	noun	f	Esqueci a chave dentro de casa.	I forgot the key inside the house.
+a mesa	table, desk	noun	f	O almoço está na mesa!	Lunch is on the table!
+a cadeira	chair	noun	f	Pegue mais uma cadeira na cozinha.	Get another chair from the kitchen.
+o sofá	sofa, couch	noun	m	Ele dormiu no sofá ontem à noite.	He slept on the couch last night.
+a cama	bed	noun	f	As crianças já estão na cama.	The kids are already in bed.
+o armário	cupboard, cabinet, wardrobe	noun	m	Os copos ficam naquele armário.	The glasses are in that cupboard.
+a estante	bookcase, shelving unit	noun	f	A estante da sala está cheia de livros.	The living room bookcase is full of books.
+a prateleira	shelf	noun	f	O açúcar está na prateleira de cima.	The sugar is on the top shelf.
+a gaveta	drawer	noun	f	Os garfos estão na primeira gaveta.	The forks are in the first drawer.
+o travesseiro	pillow	noun	m	Esse travesseiro é muito duro.	This pillow is very hard.
+o cobertor	blanket	noun	m	No inverno, eu uso dois cobertores.	In winter, I use two blankets.
+a toalha	towel, tablecloth	noun	f	Você tem uma toalha limpa?	Do you have a clean towel?
+a lâmpada	light bulb	noun	f	A lâmpada da cozinha queimou.	The kitchen light bulb burned out.
+a luz	light, electricity	noun	f	Apague a luz antes de sair.	Turn off the light before you leave.
+a geladeira	fridge, refrigerator	noun	f	Tem cerveja gelada na geladeira.	There's cold beer in the fridge.
+o fogão	stove, range	noun	m	O feijão está no fogão.	The beans are on the stove.
+o forno	oven	noun	m	O bolo ainda está no forno.	The cake is still in the oven.
+o micro-ondas	microwave	noun	m	Esquente a comida no micro-ondas.	Heat up the food in the microwave.
+a máquina de lavar	washing machine	noun	f	A máquina de lavar quebrou de novo.	The washing machine broke again.
+o ventilador	fan	noun	m	Ligue o ventilador, está calor!	Turn on the fan, it's hot!
+o ar-condicionado	air conditioning, air conditioner	noun	m	O quarto do hotel tem ar-condicionado.	The hotel room has air conditioning.
+a televisão	television, TV	noun	f	A televisão nova é enorme.	The new TV is huge.
+o chuveiro	shower	noun	m	O chuveiro elétrico não está esquentando.	The electric shower isn't heating up.
+a pia	sink	noun	f	Tem muita louça na pia.	There are lots of dishes in the sink.
+a louça	dishes, crockery	noun	f	Hoje é a sua vez de lavar a louça.	Today it's your turn to do the dishes.
+o sabonete	soap (bar)	noun	m	Acabou o sabonete do banheiro.	The bathroom soap ran out.
+o papel higiênico	toilet paper	noun	m	Não tem mais papel higiênico!	There's no more toilet paper!
+o lixo	trash, garbage	noun	m	Você levou o lixo para fora?	Did you take the trash out?
+o aluguel	rent	noun	m	O aluguel aqui é muito caro.	The rent here is very expensive.
+o prato	plate, dish, course	noun	m	Coloque os pratos na mesa.	Put the plates on the table.
+o copo	glass, cup	noun	m	Quer um copo de água?	Do you want a glass of water?
+a xícara	cup, teacup	noun	f	Tomei duas xícaras de café hoje.	I had two cups of coffee today.
+o garfo	fork	noun	m	Pode me trazer outro garfo?	Can you bring me another fork?
+a faca	knife	noun	f	Essa faca não está cortando bem.	This knife isn't cutting well.
+a colher	spoon	noun	f	Coma a sopa com a colher.	Eat the soup with the spoon.
+o guardanapo	napkin	noun	m	Pode me passar um guardanapo?	Can you pass me a napkin?
+a panela	pot, pan	noun	f	O arroz está na panela.	The rice is in the pot.
+a garrafa	bottle	noun	f	Comprei uma garrafa de vinho.	I bought a bottle of wine.
+a lata	can, tin	noun	f	Ele bebeu uma lata de refrigerante.	He drank a can of soda.
+a caixa	box, carton	noun	f	Coloquei os livros numa caixa.	I put the books in a box.
+a comida	food, meal	noun	f	A comida baiana é muito gostosa.	Bahian food is really tasty.
+a refeição	meal	noun	f	O almoço é a refeição principal.	Lunch is the main meal.
+o café da manhã	breakfast	noun	m	O café da manhã está pronto!	Breakfast is ready!
+o almoço	lunch	noun	m	O almoço de domingo é na casa da vovó.	Sunday lunch is at grandma's house.
+o jantar	dinner	noun	m	Vamos pedir pizza para o jantar?	Shall we order pizza for dinner?
+o lanche	snack, light meal	noun	m	As crianças levam lanche para a escola.	The kids take a snack to school.
+a sobremesa	dessert	noun	f	Qual é a sobremesa de hoje?	What's today's dessert?
+o café	coffee, café	noun	m	Aceita um cafezinho? Acabei de fazer café.	Would you like a coffee? I just made some.
+o chá	tea	noun	m	À noite, eu tomo chá de camomila.	At night, I drink chamomile tea.
+a água	water	noun	f	Uma água sem gás, por favor.	A still water, please.
+o suco	juice	noun	m	Quero um suco de laranja natural.	I'd like a fresh orange juice.
+o leite	milk	noun	m	O leite acabou, vou ao mercado.	We're out of milk, I'm going to the store.
+a cerveja	beer	noun	f	Eles tomaram cerveja no bar.	They had beer at the bar.
+o vinho	wine	noun	m	Prefiro vinho tinto com carne.	I prefer red wine with meat.
+o refrigerante	soft drink, soda	noun	m	As crianças não podem tomar refrigerante.	The kids can't have soda.
+o guaraná	guaraná (Brazilian soda)	noun	m	Um guaraná bem gelado, por favor!	A really cold guaraná, please!
+a água de coco	coconut water	noun	f	Na praia, a gente toma água de coco.	At the beach, we drink coconut water.
+a caipirinha	caipirinha (cocktail)	noun	f	Você já experimentou caipirinha de maracujá?	Have you ever tried passion fruit caipirinha?
+o pão	bread	noun	m	Compro pão fresco todo dia.	I buy fresh bread every day.
+o pão francês	bread roll	noun	m	Me vê seis pães franceses, por favor.	Six bread rolls, please.
+o pão de queijo	cheese bread	noun	m	O pão de queijo saiu do forno agora.	The cheese bread just came out of the oven.
+a manteiga	butter	noun	f	Passe manteiga no pão.	Spread butter on the bread.
+o queijo	cheese	noun	m	Minas Gerais é famosa pelo queijo.	Minas Gerais is famous for its cheese.
+o presunto	ham	noun	m	Duzentos gramas de presunto, por favor.	Two hundred grams of ham, please.
+o ovo	egg	noun	m	Vou fritar dois ovos.	I'm going to fry two eggs.
+o arroz	rice	noun	m	Arroz e feijão é o prato básico do brasileiro.	Rice and beans is the basic Brazilian dish.
+o feijão	beans	noun	m	Minha mãe faz o melhor feijão.	My mom makes the best beans.
+a farofa	toasted cassava flour	noun	f	Coloque farofa em cima do feijão.	Put farofa on top of the beans.
+a mandioca	cassava, manioc	noun	f	Pedimos uma porção de mandioca frita.	We ordered a portion of fried cassava.
+a tapioca	tapioca crepe, tapioca	noun	f	Comi uma tapioca de coco no café da manhã.	I ate a coconut tapioca for breakfast.
+o açaí	açaí	noun	m	Quero um açaí com banana e granola.	I want an açaí with banana and granola.
+a coxinha	coxinha, chicken croquette	noun	f	A coxinha dessa lanchonete é ótima.	The coxinha at this snack bar is great.
+o pastel	pastel, fried pastry	noun	m	Na feira, eu sempre como pastel de queijo.	At the street market, I always eat a cheese pastel.
+o salgado	savory snack	noun	m	Compramos salgados para a festa.	We bought savory snacks for the party.
+o brigadeiro	brigadeiro, chocolate fudge ball	noun	m	Tem brigadeiro em toda festa de aniversário.	There's brigadeiro at every birthday party.
+a feijoada	feijoada, black bean stew	noun	f	Aos sábados, a gente come feijoada.	On Saturdays, we eat feijoada.
+o churrasco	barbecue	noun	m	Vamos fazer um churrasco no domingo.	We're going to have a barbecue on Sunday.
+o prato feito	set meal, daily special	noun	m	O prato feito custa vinte reais.	The set meal costs twenty reais.
+o macarrão	pasta, noodles	noun	m	Fiz macarrão com molho de tomate.	I made pasta with tomato sauce.
+o molho	sauce, gravy	noun	m	O molho está um pouco salgado.	The sauce is a bit salty.
+a pizza	pizza	noun	f	Pedimos uma pizza de calabresa.	We ordered a pepperoni pizza.
+o sanduíche	sandwich	noun	m	Ela levou um sanduíche para o trabalho.	She took a sandwich to work.
+a carne	meat, beef	noun	f	Você come carne vermelha?	Do you eat red meat?
+o frango	chicken	noun	m	Hoje o almoço é frango assado.	Today lunch is roast chicken.
+o peixe	fish	noun	m	O peixe está fresco hoje?	Is the fish fresh today?
+o camarão	shrimp, prawn	noun	m	Eu adoro moqueca de camarão.	I love shrimp moqueca.
+a linguiça	sausage	noun	f	No churrasco, tem linguiça e picanha.	At the barbecue, there's sausage and picanha.
+o bife	steak	noun	m	Quero o bife bem passado.	I want the steak well done.
+a salada	salad	noun	f	A salada está sem sal.	The salad has no salt.
+a sopa	soup	noun	f	No frio, minha mãe fazia sopa.	When it was cold, my mom used to make soup.
+o açúcar	sugar	noun	m	Você toma café com açúcar?	Do you take your coffee with sugar?
+o sal	salt	noun	m	Coloque uma pitada de sal.	Add a pinch of salt.
+a pimenta	pepper, chili pepper	noun	f	Cuidado, essa pimenta é muito forte!	Careful, this pepper is really hot!
+o bolo	cake	noun	m	Fiz um bolo de cenoura com chocolate.	I made a carrot cake with chocolate.
+o biscoito	cookie, cracker	noun	m	O bebê está comendo biscoito.	The baby is eating a cookie.
+o chocolate	chocolate	noun	m	Ganhei uma caixa de chocolate.	I got a box of chocolates.
+o sorvete	ice cream	noun	m	Vamos tomar um sorvete na praça?	Shall we get some ice cream in the square?
+o doce	sweet, candy, dessert	noun	m	Minha avó fazia doces deliciosos.	My grandmother used to make delicious sweets.
+o iogurte	yogurt	noun	m	Tem iogurte natural na geladeira.	There's plain yogurt in the fridge.
+a pipoca	popcorn	noun	f	Vamos fazer pipoca e ver um filme.	Let's make popcorn and watch a movie.
+o milho	corn	noun	m	Em junho, a gente come milho cozido.	In June, we eat boiled corn.
+a batata	potato	noun	f	Descasque as batatas, por favor.	Peel the potatoes, please.
+a batata frita	French fries, chips	noun	f	Uma porção de batata frita, por favor.	A portion of fries, please.
+a fruta	fruit	noun	f	O Brasil tem muita fruta tropical.	Brazil has lots of tropical fruit.
+a banana	banana	noun	f	O macaco está comendo uma banana.	The monkey is eating a banana.
+a maçã	apple	noun	f	Ela come uma maçã todo dia.	She eats an apple every day.
+a laranja	orange	noun	f	Essas laranjas estão muito doces.	These oranges are very sweet.
+o limão	lime, lemon	noun	m	Coloque limão no peixe.	Put lime on the fish.
+o abacaxi	pineapple	noun	m	O abacaxi está bem maduro.	The pineapple is nice and ripe.
+a manga	mango	noun	f	Tem uma mangueira cheia de mangas no quintal.	There's a tree full of mangoes in the backyard.
+o mamão	papaya	noun	m	De manhã, eu como mamão.	In the morning, I eat papaya.
+a melancia	watermelon	noun	f	Vamos levar melancia para a praia.	Let's take watermelon to the beach.
+o morango	strawberry	noun	m	Ela fez uma torta de morango.	She made a strawberry pie.
+a uva	grape	noun	f	Essas uvas não têm semente.	These grapes are seedless.
+o abacate	avocado	noun	m	No Brasil, a gente come abacate com açúcar.	In Brazil, we eat avocado with sugar.
+o maracujá	passion fruit	noun	m	O suco de maracujá é calmante.	Passion fruit juice is calming.
+o coco	coconut	noun	m	Ele abriu o coco com um facão.	He opened the coconut with a machete.
+o legume	vegetable	noun	m	Crianças precisam comer legumes.	Kids need to eat vegetables.
+a verdura	greens, leafy vegetable	noun	f	Compro verdura fresca na feira.	I buy fresh greens at the street market.
+o tomate	tomato	noun	m	Corte o tomate para a salada.	Cut the tomato for the salad.
+a cebola	onion	noun	f	Estou chorando por causa da cebola.	I'm crying because of the onion.
+o alho	garlic	noun	m	O arroz brasileiro leva alho e cebola.	Brazilian rice has garlic and onion.
+a cenoura	carrot	noun	f	O coelho comeu todas as cenouras.	The rabbit ate all the carrots.
+a alface	lettuce	noun	f	Lave bem a alface antes de comer.	Wash the lettuce well before eating.
+o brócolis	broccoli	noun	m	Meu filho não come brócolis.	My son doesn't eat broccoli.
+o restaurante	restaurant	noun	m	Esse restaurante tem comida mineira.	This restaurant has food from Minas Gerais.
+a lanchonete	snack bar, diner	noun	f	Almocei na lanchonete da esquina.	I had lunch at the snack bar on the corner.
+a padaria	bakery	noun	f	Vou à padaria comprar pão.	I'm going to the bakery to buy bread.
+o cardápio	menu	noun	m	Pode me trazer o cardápio?	Can you bring me the menu?
+a conta	bill, check, account	noun	f	A conta, por favor!	The check, please!
+a gorjeta	tip	noun	f	A gorjeta já está incluída na conta.	The tip is already included in the bill.
+o pedido	order	noun	m	O seu pedido já está chegando.	Your order is on its way.
+a porção	portion, side dish	noun	f	Vamos pedir uma porção de pastel?	Shall we order a portion of pastéis?
+o rodízio	all-you-can-eat service	noun	m	Fomos a um rodízio de pizza ontem.	We went to an all-you-can-eat pizza place yesterday.
+o gelo	ice	noun	m	Uma coca com gelo e limão.	A Coke with ice and lemon.
+a receita	recipe, prescription	noun	f	Essa receita é da minha avó.	This recipe is my grandmother's.
+a fome	hunger	noun	f	Estou com muita fome!	I'm really hungry!
+a sede	thirst	noun	f	Depois do futebol, eles estavam com sede.	After soccer, they were thirsty.
+gostoso	tasty, delicious	adj		Esse bolo de fubá está muito gostoso.	This cornmeal cake is really tasty.
+delicioso	delicious	adj		A moqueca estava deliciosa.	The moqueca was delicious.
+salgado	salty, savory	adj		A comida ficou salgada demais.	The food came out too salty.
+doce	sweet	adj		Esse café está doce demais.	This coffee is too sweet.
+apimentado	spicy, hot	adj		Não gosto de comida muito apimentada.	I don't like very spicy food.
+barato	cheap, inexpensive	adj		As frutas na feira são baratas.	The fruit at the street market is cheap.
+a loja	store, shop	noun	f	A loja abre às dez horas.	The store opens at ten o'clock.
+o mercado	market, grocery store	noun	m	Passei no mercado depois do trabalho.	I stopped by the grocery store after work.
+o supermercado	supermarket	noun	m	O supermercado está cheio hoje.	The supermarket is crowded today.
+a feira	street market, fair	noun	f	Toda quarta tem feira na minha rua.	Every Wednesday there's a street market on my street.
+as compras	shopping, groceries	noun	f	Vou fazer as compras do mês.	I'm going to do the monthly grocery shopping.
+o dinheiro	money, cash	noun	m	Não tenho dinheiro na carteira.	I don't have any cash in my wallet.
+o preço	price	noun	m	Qual é o preço dessa camisa?	What's the price of this shirt?
+o real	real (Brazilian currency)	noun	m	O pão de queijo custa cinco reais.	The cheese bread costs five reais.
+o troco	change (money)	noun	m	Você esqueceu o troco!	You forgot your change!
+o caixa	checkout, cash register	noun	m	Pague no caixa, por favor.	Pay at the checkout, please.
+o cartão	card	noun	m	Vocês aceitam cartão aqui?	Do you take cards here?
+o cartão de crédito	credit card	noun	m	Vou pagar com cartão de crédito.	I'm going to pay by credit card.
+o Pix	Pix (instant bank transfer)	noun	m	Posso pagar com Pix?	Can I pay with Pix?
+o boleto	bank payment slip	noun	m	Você já pagou o boleto da internet?	Have you paid the internet bill slip yet?
+a parcela	installment	noun	f	Comprei a geladeira em dez parcelas.	I bought the fridge in ten installments.
+a nota fiscal	receipt, invoice	noun	f	Quer CPF na nota fiscal?	Do you want your CPF on the receipt?
+a promoção	sale, special offer	noun	f	Os sapatos estão em promoção.	The shoes are on sale.
+o desconto	discount	noun	m	Tem desconto no pagamento à vista?	Is there a discount for paying up front?
+a sacola	shopping bag	noun	f	A senhora precisa de sacola?	Do you need a bag, ma'am?
+o carrinho	shopping cart	noun	m	Pegue um carrinho na entrada.	Get a cart at the entrance.
+o tamanho	size	noun	m	Qual é o seu tamanho?	What's your size?
+o provador	fitting room	noun	m	Onde fica o provador?	Where is the fitting room?
+a bolsa	bag, handbag, purse	noun	f	A bolsa dela é de couro.	Her handbag is made of leather.
+a mochila	backpack	noun	f	Ele leva o lanche na mochila.	He carries his snack in his backpack.
+o quilo	kilo, kilogram	noun	m	O quilo do tomate está caro.	A kilo of tomatoes is expensive.
+a dúzia	dozen	noun	f	Uma dúzia de ovos, por favor.	A dozen eggs, please.
+o pedaço	piece, slice	noun	m	Quer um pedaço de bolo?	Do you want a piece of cake?
+a roupa	clothes, clothing	noun	f	Preciso lavar a roupa hoje.	I need to do the laundry today.
+a camiseta	T-shirt	noun	f	Ele está usando uma camiseta do Flamengo.	He's wearing a Flamengo T-shirt.
+a camisa	shirt, jersey	noun	f	Passei a camisa para a reunião.	I ironed the shirt for the meeting.
+a blusa	blouse, top, sweater	noun	f	Leve uma blusa, à noite esfria.	Take a sweater, it gets cold at night.
+a calça	pants, trousers	noun	f	Essa calça está apertada.	These pants are tight.
+a bermuda	shorts, Bermuda shorts	noun	f	No verão, eu só uso bermuda.	In summer, I only wear shorts.
+a saia	skirt	noun	f	A saia azul combina com a blusa.	The blue skirt goes with the top.
+o vestido	dress	noun	m	Ela comprou um vestido para o casamento.	She bought a dress for the wedding.
+o casaco	coat, jacket	noun	m	Leve o casaco, vai fazer frio.	Take your coat, it's going to be cold.
+o terno	suit	noun	m	O noivo usou um terno preto.	The groom wore a black suit.
+a gravata	tie, necktie	noun	f	Você precisa de gravata no trabalho?	Do you need a tie at work?
+o sapato	shoe	noun	m	Esse sapato está me machucando.	This shoe is hurting me.
+o tênis	sneakers, trainers	noun	m	Comprei um tênis para correr.	I bought sneakers for running.
+o chinelo	flip-flop, slipper	noun	m	Em casa, todo mundo anda de chinelo.	At home, everyone walks around in flip-flops.
+a bota	boot	noun	f	Essas botas são ótimas para a chuva.	These boots are great for the rain.
+a meia	sock	noun	f	Cadê o outro pé da meia?	Where's the other sock?
+a cueca	men's underwear, briefs	noun	f	Coloquei as cuecas na gaveta.	I put the underwear in the drawer.
+a calcinha	panties, women's underwear	noun	f	Ela comprou três calcinhas na promoção.	She bought three pairs of panties on sale.
+o sutiã	bra	noun	m	Ela comprou um sutiã preto.	She bought a black bra.
+o pijama	pajamas	noun	m	As crianças já estão de pijama.	The kids are already in their pajamas.
+o biquíni	bikini	noun	m	Ela esqueceu o biquíni no hotel.	She forgot her bikini at the hotel.
+a sunga	swim briefs	noun	f	Ele comprou uma sunga nova para a praia.	He bought new swim briefs for the beach.
+o boné	cap, baseball cap	noun	m	Use um boné por causa do sol.	Wear a cap because of the sun.
+o chapéu	hat	noun	m	Meu avô usava chapéu todo dia.	My grandfather used to wear a hat every day.
+os óculos	glasses, eyeglasses	noun	m	Não consigo achar meus óculos.	I can't find my glasses.
+os óculos de sol	sunglasses	noun	m	Não esqueça os óculos de sol!	Don't forget your sunglasses!
+o relógio	watch, clock	noun	m	Ganhei um relógio de aniversário.	I got a watch for my birthday.
+o anel	ring	noun	m	Ele deu um anel de ouro para ela.	He gave her a gold ring.
+o brinco	earring	noun	m	Perdi um brinco na festa.	I lost an earring at the party.
+o colar	necklace	noun	m	Esse colar é de prata.	This necklace is made of silver.
+o guarda-chuva	umbrella	noun	m	Leve o guarda-chuva, vai chover.	Take the umbrella, it's going to rain.
+o bolso	pocket	noun	m	A chave está no bolso da calça.	The key is in my pants pocket.
+a cor	color	noun	f	Qual é a sua cor favorita?	What's your favorite color?
+branco	white	adj		A camisa branca já está suja.	The white shirt is already dirty.
+preto	black	adj		Ele sempre usa roupa preta.	He always wears black clothes.
+vermelho	red	adj		Comprei um vestido vermelho.	I bought a red dress.
+azul	blue	adj		O céu está muito azul hoje.	The sky is really blue today.
+verde	green	adj		Essa banana ainda está verde.	This banana is still green.
+amarelo	yellow	adj		A camisa da seleção é amarela.	The national team's shirt is yellow.
+laranja	orange (color)	adj		Ela pintou o quarto de laranja.	She painted the bedroom orange.
+rosa	pink	adj		A menina quer uma mochila rosa.	The girl wants a pink backpack.
+roxo	purple	adj		O suco de uva é roxo.	Grape juice is purple.
+marrom	brown	adj		Ela tem olhos castanhos e uma bolsa marrom.	She has brown eyes and a brown bag.
+cinza	gray	adj		Ele comprou um terno cinza.	He bought a gray suit.
+claro	light (color), bright	adj		Prefiro roupas de cores claras no verão.	I prefer light-colored clothes in summer.
+escuro	dark	adj		Ele prefere roupas escuras.	He prefers dark clothes.

@@ -1,0 +1,300 @@
+pt	en	pos	gender	sentence_pt	sentence_en
+eu	I	pron		Eu moro perto da praia.	I live near the beach.
+você	you (singular)	pron		Você quer um café?	Do you want a coffee?
+ele	he, him, it	pron		Ele está cozinhando para a família.	He is cooking for the family.
+ela	she, her, it	pron		Ela chegou cedo hoje.	She arrived early today.
+a gente	we, us (informal)	pron		A gente vai ao cinema amanhã.	We're going to the movies tomorrow.
+nós	we, us	pron		Nós almoçamos juntos toda sexta.	We have lunch together every Friday.
+vocês	you (plural)	pron		Vocês já conhecem o Rio de Janeiro?	Have you all been to Rio de Janeiro?
+eles	they, them (masc. or mixed)	pron		Eles estão jogando futebol no parque.	They are playing soccer in the park.
+elas	they, them (fem.)	pron		Elas foram à feira de manhã.	They went to the street market in the morning.
+o senhor	you (formal, to a man), sir	pron		O senhor precisa de ajuda?	Do you need help, sir?
+a senhora	you (formal, to a woman), madam	pron		A senhora quer sentar aqui?	Would you like to sit here, ma'am?
+me	me, myself	pron		Você me ajuda com essa mala?	Can you help me with this suitcase?
+te	you (informal object)	pron		Eu te mando uma mensagem depois.	I'll send you a message later.
+nos	us, ourselves	pron		Ela nos convidou para o jantar.	She invited us to dinner.
+mim	me (after a preposition)	pron		Esse presente é para mim?	Is this present for me?
+comigo	with me	pron		Você quer ir comigo à padaria?	Do you want to go to the bakery with me?
+meu	my, mine (masc.)	det		Meu irmão mora em São Paulo.	My brother lives in São Paulo.
+minha	my, mine (fem.)	det		Minha mãe faz um bolo ótimo.	My mom makes a great cake.
+seu	your, yours; his, her (masc.)	det		Qual é o seu nome?	What is your name?
+sua	your, yours; his, her (fem.)	det		Sua casa é muito bonita.	Your house is very beautiful.
+dele	his, of him	pron		O carro dele está na garagem.	His car is in the garage.
+dela	her, hers, of her	pron		A bolsa dela é vermelha.	Her bag is red.
+deles	their, theirs (masc. or mixed)	pron		A casa deles fica no centro.	Their house is downtown.
+delas	their, theirs (fem.)	pron		As filhas delas estudam na mesma escola.	Their daughters go to the same school.
+nosso	our, ours (masc.)	det		Nosso apartamento tem dois quartos.	Our apartment has two bedrooms.
+nossa	our, ours (fem.)	det		Nossa cidade é pequena e tranquila.	Our town is small and quiet.
+este	this (masc.)	det		Este livro é muito interessante.	This book is very interesting.
+esta	this (fem.)	det		Esta semana eu trabalhei muito.	This week I worked a lot.
+esse	this, that (masc.)	det		Esse celular é novo?	Is this phone new?
+essa	this, that (fem.)	det		Essa camiseta custa trinta reais.	This T-shirt costs thirty reais.
+aquele	that (over there, masc.)	det		Aquele prédio é um hotel.	That building over there is a hotel.
+aquela	that (over there, fem.)	det		Aquela moça é minha prima.	That young woman is my cousin.
+isto	this (thing)	pron		Você sabe o que é isto?	Do you know what this is?
+isso	this, that (thing)	pron		Isso é muito importante para mim.	That is very important to me.
+aquilo	that (thing over there)	pron		O que é aquilo no céu?	What is that in the sky?
+alguém	someone, somebody, anyone	pron		Alguém ligou para você hoje.	Someone called you today.
+ninguém	nobody, no one, anyone	pron		Ninguém atendeu o telefone.	Nobody answered the phone.
+algo	something, anything	pron		Você quer comer algo?	Do you want to eat something?
+alguma coisa	something, anything	phrase		Você precisa de alguma coisa?	Do you need anything?
+nada	nothing, anything	pron		Eu não comprei nada na feira.	I didn't buy anything at the market.
+tudo	everything, all	pron		Tudo está pronto para a festa.	Everything is ready for the party.
+todo mundo	everybody, everyone	pron		Todo mundo gostou do show.	Everybody liked the show.
+todo	all, every, whole (masc.)	det		Ele trabalhou o dia todo.	He worked all day.
+toda	all, every, whole (fem.)	det		Toda segunda eu vou à academia.	Every Monday I go to the gym.
+todos	all, everyone	pron		Todos chegaram na hora certa.	Everyone arrived on time.
+cada	each, every	det		Cada aluno tem um livro.	Each student has a book.
+outro	other, another (masc.)	det		Quero outro copo de água, por favor.	I want another glass of water, please.
+outra	other, another (fem.)	det		Vamos tentar outra vez.	Let's try again.
+algum	some, any (masc.)	det		Você tem algum irmão?	Do you have any brothers?
+alguma	some, any (fem.)	det		Alguma vez você foi à Bahia?	Have you ever been to Bahia?
+alguns	some, a few (masc.)	det		Alguns amigos vieram ontem à noite.	Some friends came over last night.
+algumas	some, a few (fem.)	det		Comprei algumas frutas no mercado.	I bought some fruit at the supermarket.
+nenhum	no, none, not any (masc.)	det		Não tenho nenhum problema com isso.	I don't have any problem with that.
+nenhuma	no, none, not any (fem.)	det		Não vi nenhuma mensagem sua.	I didn't see any message from you.
+qualquer	any, whichever	det		Pode sentar em qualquer lugar.	You can sit anywhere.
+vários	several, various	det		Eu tenho vários amigos em Fortaleza.	I have several friends in Fortaleza.
+mesmo	same; really, even	det		Nós estudamos na mesma escola.	We studied at the same school.
+muitos	many, a lot of	det		Muitos turistas visitam o Rio no verão.	Many tourists visit Rio in the summer.
+poucos	few, not many	det		Poucos alunos vieram à aula hoje.	Few students came to class today.
+muita gente	a lot of people	phrase		Tinha muita gente na praia ontem.	There were a lot of people at the beach yesterday.
+o	the (masc.)	det		O ônibus chegou atrasado.	The bus arrived late.
+a	the (fem.)	det		A padaria abre às seis.	The bakery opens at six.
+os	the (masc. pl.)	det		Os meninos estão na escola.	The boys are at school.
+as	the (fem. pl.)	det		As lojas fecham às dez.	The stores close at ten.
+um	a, an, one (masc.)	det		Eu tenho um cachorro preto.	I have a black dog.
+uma	a, an, one (fem.)	det		Ela comprou uma bicicleta nova.	She bought a new bike.
+uns	some, a few, about (masc.)	det		Fiquei uns dias na casa da minha avó.	I stayed a few days at my grandma's house.
+umas	some, a few, about (fem.)	det		Esperei umas duas horas no aeroporto.	I waited about two hours at the airport.
+de	of, from, about	prep		Eu sou de Belo Horizonte.	I'm from Belo Horizonte.
+em	in, on, at	prep		Ele mora em Salvador com a família.	He lives in Salvador with his family.
+para	for, to, in order to	prep		Esse presente é para a minha irmã.	This present is for my sister.
+pra	for, to (informal form of para)	prep		Vou pra casa agora.	I'm going home now.
+por	for, by, through, per	prep		O hotel custa duzentos reais por noite.	The hotel costs two hundred reais per night.
+com	with	prep		Eu tomo café com leite.	I drink coffee with milk.
+sem	without	prep		Quero um suco sem açúcar.	I want a juice without sugar.
+até	until, up to, as far as; even	prep		A loja fica aberta até as oito.	The store is open until eight.
+desde	since	prep		Moro aqui desde 2020.	I've lived here since 2020.
+entre	between, among	prep		Ela sentou entre os dois amigos.	She sat between the two friends.
+sobre	about, on, over	prep		Vamos conversar sobre a viagem.	Let's talk about the trip.
+contra	against	prep		O Brasil jogou contra a Argentina.	Brazil played against Argentina.
+durante	during	prep		Choveu muito durante a noite.	It rained a lot during the night.
+perto de	near, close to	prep		Moro perto do metrô.	I live near the subway.
+longe de	far from	prep		A escola fica longe de casa.	The school is far from home.
+dentro de	inside, within	prep		As chaves estão dentro da bolsa.	The keys are inside the bag.
+fora de	outside, out of	prep		Ele trabalha fora da cidade.	He works outside the city.
+em cima de	on, on top of	prep		O celular está em cima da mesa.	The phone is on the table.
+embaixo de	under, underneath	prep		O gato está embaixo da cama.	The cat is under the bed.
+antes de	before	prep		Lave as mãos antes de comer.	Wash your hands before eating.
+depois de	after	prep		Depois do almoço, eu tomo um cafezinho.	After lunch, I have a little coffee.
+cerca de	about, around (approximately)	prep		A viagem durou cerca de três horas.	The trip took about three hours.
+apesar de	despite, in spite of	prep		Fomos à praia apesar da chuva.	We went to the beach despite the rain.
+no	in the, on the, at the (em + o)	prep		O livro está no quarto.	The book is in the bedroom.
+na	in the, on the, at the (em + a)	prep		Eles estão na praia.	They are at the beach.
+nas	in the, on the, at the (em + as)	prep		Viajamos nas férias de julho.	We traveled during the July holidays.
+do	of the, from the (de + o)	prep		Ele saiu do escritório às sete.	He left the office at seven.
+da	of the, from the (de + a)	prep		Esse é o livro da minha professora.	This is my teacher's book.
+dos	of the, from the (de + os)	prep		Gosto muito dos seus amigos.	I really like your friends.
+das	of the, from the (de + as)	prep		Ela tem medo das baratas.	She is afraid of cockroaches.
+ao	to the (a + o)	prep		Vamos ao shopping no sábado.	Let's go to the mall on Saturday.
+à	to the, at the (a + a)	prep		Ela foi à farmácia de manhã.	She went to the pharmacy in the morning.
+às	at (time), to the (a + as)	prep		A aula começa às nove.	Class starts at nine.
+pelo	through the, by the, for the (por + o)	prep		Passamos pelo centro da cidade.	We went through downtown.
+pela	through the, by the, for the (por + a)	prep		Ele olhou pela janela do ônibus.	He looked out the bus window.
+num	in a, on a, at a (em + um)	prep		Ela trabalha num hospital grande.	She works at a big hospital.
+numa	in a, on a, at a (em + uma)	prep		Moramos numa rua bem tranquila.	We live on a very quiet street.
+nesse	in this, in that, on that (em + esse)	prep		Nesse dia eu estava em casa.	On that day I was at home.
+naquele	in that, at that (em + aquele)	prep		Eu morava naquele prédio azul.	I used to live in that blue building.
+desse	of this, of that (de + esse)	prep		Gostei muito desse restaurante.	I really liked this restaurant.
+disso	of this, of that, about that (de + isso)	pron		Eu não gosto disso.	I don't like that.
+daqui	from here	adv		A estação fica a dez minutos daqui.	The station is ten minutes from here.
+e	and	conj		Eu e minha irmã fomos à praia.	My sister and I went to the beach.
+ou	or	conj		Você quer café ou chá?	Do you want coffee or tea?
+mas	but	conj		Eu quero ir, mas estou cansado.	I want to go, but I'm tired.
+porque	because	conj		Fiquei em casa porque estava chovendo.	I stayed home because it was raining.
+se	if, whether	conj		Não sei se ele vem hoje.	I don't know if he's coming today.
+que	that, which, who; than	conj		Acho que ela está em casa.	I think that she's at home.
+então	so, then	conj		Estava frio, então fiquei em casa.	It was cold, so I stayed home.
+nem	nor, not even	conj		Ele não come carne nem peixe.	He doesn't eat meat or fish.
+enquanto	while	conj		Ela ouve música enquanto cozinha.	She listens to music while she cooks.
+porém	however, but	conj		O hotel é bom, porém é caro.	The hotel is good, but it's expensive.
+senão	otherwise, or else	conj		Saia agora, senão você vai perder o ônibus.	Leave now, or else you'll miss the bus.
+por isso	that's why, so, therefore	phrase		Perdi o ônibus, por isso cheguei atrasado.	I missed the bus, that's why I was late.
+ou seja	that is, in other words	phrase		Ele chega às oito, ou seja, daqui a uma hora.	He arrives at eight, that is, in an hour.
+por exemplo	for example	phrase		Gosto de esportes, por exemplo, vôlei e natação.	I like sports, for example, volleyball and swimming.
+o que	what	pron		O que você vai fazer hoje?	What are you going to do today?
+qual	which, what	pron		Qual ônibus vai para o centro?	Which bus goes downtown?
+quais	which, what (plural)	pron		Quais línguas você fala?	Which languages do you speak?
+quem	who, whom	pron		Quem vai buscar as crianças?	Who is going to pick up the kids?
+onde	where	adv		Onde fica o banheiro?	Where is the bathroom?
+aonde	where (to)	adv		Aonde vocês vão nas férias?	Where are you going on vacation?
+de onde	where from	phrase		De onde você é?	Where are you from?
+cadê	where is, where are (informal)	adv		Cadê o controle da televisão?	Where's the TV remote?
+quando	when	adv		Quando você volta de viagem?	When are you coming back from your trip?
+como	how; like, as	adv		Como você vai para o trabalho?	How do you get to work?
+por que	why	adv		Por que você está triste?	Why are you sad?
+quanto	how much	adv		Quanto custa esse tênis?	How much are these sneakers?
+quantos	how many (masc.)	det		Quantos anos você tem?	How old are you?
+quantas	how many (fem.)	det		Quantas pessoas vêm para o jantar?	How many people are coming to dinner?
+zero	zero	num		O jogo terminou dois a zero.	The game ended two to nothing.
+dois	two (masc.)	num		Eu tenho dois irmãos mais velhos.	I have two older brothers.
+duas	two (fem.)	num		Comprei duas passagens de ônibus.	I bought two bus tickets.
+três	three	num		A reunião é às três da tarde.	The meeting is at three in the afternoon.
+quatro	four	num		Minha filha tem quatro anos.	My daughter is four years old.
+cinco	five	num		Trabalho cinco dias por semana.	I work five days a week.
+seis	six	num		Somos seis na minha família.	There are six of us in my family.
+sete	seven	num		A semana tem sete dias.	The week has seven days.
+oito	eight	num		O jantar fica pronto às oito.	Dinner will be ready at eight.
+nove	nine	num		Meu filho faz nove anos amanhã.	My son turns nine tomorrow.
+dez	ten	num		Eu ando dez quilômetros por dia.	I walk ten kilometers a day.
+onze	eleven	num		Um time de futebol tem onze jogadores.	A soccer team has eleven players.
+doze	twelve	num		Comprei doze ovos no mercado.	I bought twelve eggs at the supermarket.
+treze	thirteen	num		O ônibus treze passa na minha rua.	Bus number thirteen goes down my street.
+quatorze	fourteen (also spelled catorze)	num		Minha sobrinha fez quatorze anos ontem.	My niece turned fourteen yesterday.
+quinze	fifteen	num		O filme começa em quinze minutos.	The movie starts in fifteen minutes.
+dezesseis	sixteen	num		Moro no apartamento dezesseis.	I live in apartment sixteen.
+dezessete	seventeen	num		A aula termina às dezessete horas.	Class ends at 5 p.m.
+dezoito	eighteen	num		No Brasil, você pode dirigir com dezoito anos.	In Brazil, you can drive at eighteen.
+dezenove	nineteen	num		O queijo custa dezenove reais.	The cheese costs nineteen reais.
+vinte	twenty	num		A viagem dura uns vinte minutos.	The trip takes about twenty minutes.
+trinta	thirty	num		O mês de abril tem trinta dias.	April has thirty days.
+quarenta	forty	num		Meu pai fez quarenta anos ontem.	My dad turned forty yesterday.
+cinquenta	fifty	num		Essa camisa custou cinquenta reais.	This shirt cost fifty reais.
+sessenta	sixty	num		Uma hora tem sessenta minutos.	An hour has sixty minutes.
+setenta	seventy	num		Minha avó tem setenta anos e adora dançar.	My grandma is seventy and loves to dance.
+oitenta	eighty	num		O limite nesta estrada é oitenta quilômetros por hora.	The limit on this road is eighty kilometers per hour.
+noventa	ninety	num		Ele tirou noventa na prova de matemática.	He got ninety on the math test.
+cem	one hundred	num		Mais de cem pessoas vieram à festa.	More than a hundred people came to the party.
+mil	one thousand	num		O aluguel custa mil e quinhentos reais.	The rent costs fifteen hundred reais.
+meia	half (in times); six (when saying phone numbers)	num		Eu chego às duas e meia.	I arrive at two thirty.
+primeiro	first	num		Hoje é o meu primeiro dia no trabalho.	Today is my first day at work.
+segundo	second	num		Moro no segundo andar.	I live on the second floor.
+terceiro	third	num		Ele chegou em terceiro lugar na corrida.	He came in third place in the race.
+quarto	fourth	num		Este é o quarto café que eu tomo hoje.	This is the fourth coffee I've had today.
+quinto	fifth	num		Ficamos na quinta fila do cinema.	We sat in the fifth row at the movie theater.
+sexto	sixth	num		Meu filho está no sexto ano.	My son is in sixth grade.
+sétimo	seventh	num		Ela mora no sétimo andar.	She lives on the seventh floor.
+oitavo	eighth	num		Agosto é o oitavo mês do ano.	August is the eighth month of the year.
+nono	ninth	num		Ele está no nono ano da escola.	He is in ninth grade.
+décimo	tenth	num		Hoje é o décimo aniversário da loja.	Today is the store's tenth anniversary.
+muito	very, a lot, much, many	adv		Eu gosto muito de música brasileira.	I really like Brazilian music.
+pouco	little, not much	adv		Ela fala pouco nas reuniões.	She doesn't talk much in meetings.
+um pouco	a little, a bit	phrase		Eu falo um pouco de português.	I speak a little Portuguese.
+mais	more, most, plus	adv		Quero mais arroz, por favor.	I want more rice, please.
+menos	less, fewer, minus	adv		Hoje está menos quente que ontem.	Today is less hot than yesterday.
+bastante	quite, a lot, plenty	adv		Choveu bastante essa semana.	It rained quite a lot this week.
+demais	too, too much; a lot	adv		Esse sapato é caro demais.	These shoes are too expensive.
+tanto	so much, as much	adv		Por que você trabalha tanto?	Why do you work so much?
+tão	so, as	adv		Esse bolo está tão gostoso!	This cake is so good!
+quase	almost, nearly	adv		Quase perdi o trem hoje.	I almost missed the train today.
+meio	kind of, a bit; half	adv		Estou meio cansado hoje.	I'm kind of tired today.
+apenas	only, just	adv		Tenho apenas dez reais na carteira.	I only have ten reais in my wallet.
+só	only, just	adv		Só tem um banheiro na casa.	There's only one bathroom in the house.
+mais ou menos	more or less, so-so	phrase		Eu entendo espanhol mais ou menos.	I understand Spanish more or less.
+também	also, too, as well	adv		Eu também gosto de pizza.	I like pizza too.
+também não	not either, neither	phrase		Eu também não gosto de café.	I don't like coffee either.
+hoje	today	adv		Hoje o restaurante está fechado.	The restaurant is closed today.
+ontem	yesterday	adv		Ontem eu fui ao médico.	Yesterday I went to the doctor.
+amanhã	tomorrow	adv		Amanhã vou acordar cedo.	Tomorrow I'm going to wake up early.
+anteontem	the day before yesterday	adv		Anteontem fomos a uma roda de samba.	The day before yesterday we went to a samba gathering.
+depois de amanhã	the day after tomorrow	phrase		A prova é depois de amanhã.	The test is the day after tomorrow.
+agora	now	adv		Não posso falar agora, estou dirigindo.	I can't talk now, I'm driving.
+já	already, yet, ever; right away	adv		Você já almoçou hoje?	Have you had lunch yet today?
+ainda	still, yet	adv		Ainda estou no trabalho.	I'm still at work.
+ainda não	not yet	phrase		Ainda não li esse livro.	I haven't read this book yet.
+logo	soon, right away	adv		O médico vai chegar logo.	The doctor will arrive soon.
+daqui a pouco	in a little while, soon	phrase		O ônibus chega daqui a pouco.	The bus is coming in a little while.
+mais tarde	later	phrase		Eu ligo para você mais tarde.	I'll call you later.
+cedo	early	adv		Eu acordo cedo durante a semana.	I wake up early during the week.
+tarde	late	adv		Ele sempre chega tarde ao trabalho.	He always gets to work late.
+antes	before, earlier, beforehand	adv		Antes eu morava em Recife.	I used to live in Recife.
+depois	after, afterwards, later	adv		Vamos jantar e depois ver um filme.	Let's have dinner and then watch a movie.
+nunca	never	adv		Eu nunca comi feijoada.	I've never eaten feijoada.
+sempre	always	adv		Ela sempre toma café da manhã em casa.	She always has breakfast at home.
+às vezes	sometimes	adv		Às vezes a gente almoça no restaurante.	Sometimes we have lunch at the restaurant.
+geralmente	usually, generally	adv		Geralmente eu vou de ônibus.	I usually go by bus.
+normalmente	normally, usually	adv		Normalmente o mercado fecha às dez.	The supermarket normally closes at ten.
+muitas vezes	often, many times	phrase		Muitas vezes eu trabalho de casa.	I often work from home.
+de vez em quando	now and then, occasionally	phrase		De vez em quando eu como pizza.	Every now and then I eat pizza.
+quase nunca	hardly ever, almost never	phrase		Eu quase nunca bebo refrigerante.	I hardly ever drink soda.
+todo dia	every day	phrase		Eu tomo café todo dia.	I drink coffee every day.
+de novo	again	phrase		Ele esqueceu a chave de novo.	He forgot the key again.
+de repente	suddenly, all of a sudden	phrase		De repente começou a chover.	Suddenly it started to rain.
+finalmente	finally, at last	adv		Finalmente as férias chegaram!	Vacation is finally here!
+atualmente	currently, nowadays (not actually)	adv		Atualmente eu moro em Brasília.	I currently live in Brasília.
+hoje em dia	nowadays, these days	phrase		Hoje em dia as pessoas usam muito o celular.	Nowadays people use their phones a lot.
+de manhã	in the morning	phrase		Eu corro no parque de manhã.	I run in the park in the morning.
+à tarde	in the afternoon	phrase		A gente estuda à tarde.	We study in the afternoon.
+à noite	at night, in the evening	phrase		À noite eu leio um pouco.	At night I read a little.
+na semana passada	last week	phrase		Na semana passada eu fiquei doente.	Last week I got sick.
+na semana que vem	next week	phrase		Vou viajar na semana que vem.	I'm going to travel next week.
+aqui	here	adv		Aqui tem um café muito bom.	There's a really good café here.
+aí	there (near you)	adv		Como está o tempo aí?	How's the weather there?
+ali	there (nearby, visible)	adv		O ponto de ônibus fica ali.	The bus stop is over there.
+lá	there (far away)	adv		Meus pais moram lá no Nordeste.	My parents live up in the Northeast.
+dentro	inside, in	adv		As crianças estão lá dentro.	The kids are inside.
+fora	outside, out	adv		Hoje vamos jantar fora.	Today we're going to eat out.
+em cima	upstairs, on top, above	adv		O banheiro fica lá em cima.	The bathroom is upstairs.
+embaixo	downstairs, below, underneath	adv		O porteiro está lá embaixo.	The doorman is downstairs.
+atrás	behind, in the back	adv		As crianças sentaram atrás.	The kids sat in the back.
+ao lado	next door, beside	adv		A farmácia fica logo ao lado.	The pharmacy is right next door.
+em casa	at home	phrase		Hoje eu vou ficar em casa.	Today I'm going to stay at home.
+por aqui	around here, this way	phrase		Tem um banco por aqui?	Is there a bank around here?
+bem	well, fine; very	adv		Ela canta muito bem.	She sings very well.
+mal	badly, poorly; barely	adv		Dormi mal ontem à noite.	I slept badly last night.
+devagar	slowly	adv		Fale mais devagar, por favor.	Speak more slowly, please.
+assim	like this, like that, this way	adv		Não fale assim com a sua mãe.	Don't talk to your mother like that.
+juntos	together	adv		Vamos almoçar juntos amanhã?	Shall we have lunch together tomorrow?
+melhor	better, best	adv		Hoje estou me sentindo melhor.	Today I'm feeling better.
+pior	worse, worst	adv		O trânsito está pior hoje.	The traffic is worse today.
+realmente	really, truly	adv		Você realmente gostou do filme?	Did you really like the movie?
+principalmente	mainly, especially	adv		Gosto de frutas, principalmente de manga.	I like fruit, especially mango.
+talvez	maybe, perhaps	adv		Talvez no sábado, ainda não sei.	Maybe on Saturday, I don't know yet.
+aliás	by the way; actually	adv		Aliás, você viu minhas chaves?	By the way, have you seen my keys?
+sim	yes	adv		Sim, eu quero um pedaço de bolo.	Yes, I want a piece of cake.
+não	no, not	adv		Não, obrigado, eu já comi.	No, thanks, I've already eaten.
+claro!	of course, sure	interj		Claro, pode usar meu celular.	Sure, you can use my phone.
+com certeza	definitely, for sure	phrase		Com certeza, eu vou à sua festa!	I'll definitely come to your party!
+de jeito nenhum	no way, not at all	phrase		Não vou sair hoje de jeito nenhum.	There's no way I'm going out today.
+oi	hi, hello	interj		Oi, eu sou a nova vizinha.	Hi, I'm the new neighbor.
+olá	hello	interj		Olá, meu nome é Pedro.	Hello, my name is Pedro.
+tchau	bye	interj		Tchau, mãe, estou saindo agora!	Bye, Mom, I'm leaving now!
+até amanhã	see you tomorrow	phrase		Tchau, Ana, até amanhã!	Bye, Ana, see you tomorrow!
+até logo	see you later	phrase		Até logo, boa viagem para vocês!	See you later, have a good trip!
+até mais	see you, see you later	phrase		Obrigada pela ajuda, até mais!	Thanks for the help, see you!
+bom dia	good morning	phrase		Bom dia! Você dormiu bem?	Good morning! Did you sleep well?
+boa tarde	good afternoon	phrase		Boa tarde, posso falar com a Júlia?	Good afternoon, may I speak to Júlia?
+boa noite	good evening, good night	phrase		Boa noite, gente, vou dormir agora.	Good night, everyone, I'm going to bed now.
+obrigado	thank you (said by a man)	interj		Obrigado pela carona, Marcos!	Thanks for the ride, Marcos!
+obrigada	thank you (said by a woman)	interj		Obrigada, o jantar estava delicioso!	Thank you, dinner was delicious!
+valeu	thanks (informal)	interj		Valeu pela ajuda com a mudança!	Thanks for the help with the move!
+por favor	please	phrase		Um suco de laranja, por favor.	An orange juice, please.
+de nada	you're welcome	phrase		De nada, foi um prazer ajudar.	You're welcome, it was a pleasure to help.
+com licença	excuse me (to pass or interrupt)	phrase		Com licença, posso passar?	Excuse me, can I get through?
+desculpa	sorry, excuse me	interj		Desculpa, eu não entendi.	Sorry, I didn't understand.
+desculpe	sorry, excuse me (more formal)	interj		Desculpe o atraso, o trânsito estava terrível.	Sorry for the delay, the traffic was terrible.
+perdão	pardon, sorry	interj		Perdão, pode repetir a pergunta?	Pardon, can you repeat the question?
+tudo bem?	how are you?, everything okay?	phrase		Oi, Carla, tudo bem?	Hi, Carla, how are you?
+tudo bom?	how's it going?, all good?	phrase		E você, tudo bom com a família?	And you, is everything good with the family?
+e aí?	what's up?, so?	interj		E aí, como foi a prova?	So, how did the test go?
+tá bom	okay, all right	phrase		Tá bom, vamos ao cinema hoje.	Okay, let's go to the movies today.
+beleza	cool, okay, all right (informal)	interj		Beleza, a gente se encontra às oito.	Cool, we'll meet at eight.
+sem problema	no problem	phrase		Sem problema, eu te espero aqui.	No problem, I'll wait for you here.
+pode ser	maybe, sure, that works	phrase		Pizza hoje? Pode ser, estou com fome.	Pizza today? Sure, I'm hungry.
+pois é	yeah, exactly, I know	phrase		Pois é, o trânsito hoje estava horrível.	Yeah, I know, the traffic today was awful.
+pois não	yes?, how can I help you?	phrase		Pois não, o que o senhor deseja?	Yes, sir, what would you like?
+né	right?, isn't it? (tag)	interj		Está quente hoje, né?	It's hot today, isn't it?
+como assim?	what do you mean?	phrase		Como assim, você perdeu o voo?	What do you mean, you missed the flight?
+nossa!	wow!, gosh!	interj		Nossa, que calor hoje!	Wow, it's so hot today!
+ai	ouch, oh	interj		Ai, machuquei o dedo!	Ouch, I hurt my finger!
+ué	huh?, what? (surprise)	interj		Ué, cadê a minha chave?	Huh, where's my key?
+opa	oops; hey	interj		Opa, desculpa, não vi você aí.	Oops, sorry, I didn't see you there.
+que pena	what a pity, too bad	phrase		Que pena, o show foi cancelado.	What a pity, the show was canceled.
+parabéns	congratulations, happy birthday	interj		Parabéns pelo seu aniversário!	Happy birthday!
+saúde!	bless you; cheers	interj		Saúde! Vamos brindar aos noivos.	Cheers! Let's toast the bride and groom.
+bom apetite	enjoy your meal	phrase		Bom apetite, a comida está na mesa.	Enjoy your meal, the food is on the table.
+boa sorte	good luck	phrase		Boa sorte na entrevista de amanhã!	Good luck at tomorrow's interview!
+boa viagem	have a good trip	phrase		Boa viagem e mande fotos!	Have a good trip and send photos!
+muito prazer	nice to meet you	phrase		Muito prazer, eu sou o Rafael.	Nice to meet you, I'm Rafael.
+seja bem-vindo	welcome	phrase		Seja bem-vindo à nossa casa!	Welcome to our home!
