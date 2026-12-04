@@ -1,0 +1,11 @@
+.venv
+build
+out
+.next
+.superpowers
+.claude
+__pycache__
+*.apkg
+src/generated
+*.tsbuildinfo
+next-env.d.ts
