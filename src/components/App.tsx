@@ -1,11 +1,12 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import deckData from '@/generated/deck.json'
 import { createPlayer } from '@/lib/audio-player'
 import type { Deck } from '@/lib/deck/types'
 // Imported for its side effect too: the beforeinstallprompt listener attaches at app load.
 import '@/lib/install-prompt'
+import { registerSw } from '@/lib/register-sw'
 import { Home } from './Home'
 import { InstallGate } from './InstallGate'
 import { Settings } from './Settings'
@@ -56,6 +57,10 @@ function Main() {
 }
 
 export function App() {
+  useEffect(() => {
+    registerSw()
+  }, [])
+
   return (
     <InstallGate>
       <Main />
