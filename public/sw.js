@@ -1,9 +1,12 @@
 /* global self, caches, module */
 /* Offline service worker. Plain JS: it is served as-is from public/. */
 
-const APP_CACHE = 'app-v1'
+// Both placeholders are replaced at build time by scripts/sw-manifest.ts.
+const PRECACHE = (typeof self !== 'undefined' && self.__PRECACHE) || []
+const BUILD_ID = (typeof self !== 'undefined' && self.__BUILD_ID) || 'dev'
+const APP_CACHE = 'app-' + BUILD_ID
 const AUDIO_CACHE = 'audio-v1'
-const OPTIONAL_ASSETS = ['/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png', '/icon.svg']
+const NAVIGATE_TIMEOUT_MS = 3000
 
 // Decides which strategy handles a request. Pure, so tests can import it.
 function route(url, mode, origin) {
@@ -26,30 +29,48 @@ function route(url, mode, origin) {
 if (typeof module !== 'undefined') module.exports = { route }
 
 async function putIfOk(cache, request, response) {
-  if (response && response.ok) await cache.put(request, response.clone())
+  if (response && response.status === 200) {
+    try {
+      await cache.put(request, response.clone())
+    } catch {
+      // Quota or similar: still return the network response.
+    }
+  }
   return response
 }
 
 async function install() {
   const cache = await caches.open(APP_CACHE)
-  const page = await fetch('/')
-  if (!page.ok) throw new Error('Could not cache / (' + page.status + ')')
-  const html = await page.clone().text()
+  // '/' must succeed; bypass the HTTP cache so it matches this build.
+  const page = await fetch('/', { cache: 'reload' })
+  if (page.status !== 200) throw new Error('Could not cache / (' + page.status + ')')
   await cache.put('/', page)
-  const staticUrls = new Set(html.match(/\/_next\/static\/[^"'\\\s)<>]+/g) || [])
-  const urls = [...staticUrls, ...OPTIONAL_ASSETS]
-  // One missing optional asset must not fail the whole install.
-  await Promise.allSettled(urls.map(async (u) => putIfOk(cache, u, await fetch(u))))
+  // One missing asset must not fail the whole install.
+  await Promise.allSettled(PRECACHE.filter((u) => u !== '/').map(async (u) => putIfOk(cache, u, await fetch(u))))
+}
+
+function fetchWithTimeout(request, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error('timeout')), ms)
+    fetch(request).then(
+      (r) => {
+        clearTimeout(timer)
+        resolve(r)
+      },
+      (e) => {
+        clearTimeout(timer)
+        reject(e)
+      },
+    )
+  })
 }
 
 async function navigate(request) {
   const cache = await caches.open(APP_CACHE)
   try {
-    const response = await fetch(request)
-    if (response.ok) {
-      const key = new URL(request.url).pathname === '/' ? '/' : request
-      await cache.put(key, response.clone())
-    }
+    const response = await fetchWithTimeout(request, NAVIGATE_TIMEOUT_MS)
+    const key = new URL(request.url).pathname === '/' ? '/' : request
+    await putIfOk(cache, key, response)
     return response
   } catch (err) {
     const cached = (await cache.match(request)) || (await cache.match('/'))
@@ -75,7 +96,7 @@ if (typeof self !== 'undefined' && typeof self.addEventListener === 'function') 
     event.waitUntil(
       caches
         .keys()
-        .then((names) => Promise.all(names.filter((n) => n !== APP_CACHE && n !== AUDIO_CACHE).map((n) => caches.delete(n))))
+        .then((names) => Promise.all(names.filter((n) => n.startsWith('app-') && n !== APP_CACHE).map((n) => caches.delete(n))))
         .then(() => self.clients.claim()),
     )
   })
