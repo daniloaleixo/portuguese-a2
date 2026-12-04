@@ -6,7 +6,8 @@ import type { Progress } from '@/lib/storage/schema'
 
 export type QueueCard = { word: Word; dir: Direction; id: CardId }
 
-const EARLY_LEARNING_MS = 20 * 60_000
+/** nextCard offers a learning card this early when nothing else is left. */
+export const EARLY_LEARNING_MS = 20 * 60_000
 
 const other = (dir: Direction): Direction => (dir === 'pt-en' ? 'en-pt' : 'pt-en')
 const isLearning = (c: StoredCard) => c.state === 1 || c.state === 3

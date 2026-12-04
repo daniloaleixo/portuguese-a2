@@ -1,3 +1,5 @@
-export default function Home() {
-  return <main>Português</main>
+import { App } from '@/components/App'
+
+export default function Page() {
+  return <App />
 }
